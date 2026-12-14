@@ -182,7 +182,7 @@
     if (/^wyrok/.test(o)) return 'wyrok';
     if (/^postanowienie/.test(o)) return 'postanowienie';
     if (p.poprzednia) return 'wyrok';
-    if (/\bnc\b/.test(norm(p.sygnatura))) return 'nakaz zapłaty';
+    if (/\bg?nc\b/.test(norm(p.sygnatura))) return 'nakaz zapłaty';
     return '';
   }
 

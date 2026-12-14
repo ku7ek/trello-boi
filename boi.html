@@ -135,7 +135,7 @@
   var esc = function (x) { return String(x || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   // opis: dane z opisu karty. pola: dane użyte w wiadomości (opis, dane zapamiętane i wpisane w okienku).
   var opis = {}, pola = {}, sad = null, edytowana = false, lista = '', boi = {}, wydz = {};
-  var pustyOpis = false, wnOpis = {}, reczne = {}, zapisTimer = null;
+  var pustyOpis = false, wnOpis = {}, reczne = {}, zapisTimer = null, nazwaKarty = '';
   var DANE = { dSad: 'sad', dWydzial: 'wydzial', dSygn: 'sygnatura', dPowod: 'powod', dPozwany: 'pozwany' };
 
   function opcje(id, slownik, opisOpcji) {
@@ -217,8 +217,7 @@
       : boiW.adres ? { adres: boiW.adres, zrodlo: 'BOI, bo sąd nie podaje adresu tego wydziału' }
       : zast || wydW;
     if (!reczne.rola && admin) $('rola').value = 'skarzacej';
-    // Bez sygnatury najpierw trzeba ją ustalić, więc okienko proponuje zapytanie o sygnaturę.
-    if (!reczne.rodzaj) $('rodzaj').value = pola.sygnatura ? 'boi' : 'sygnatura';
+    if (!reczne.rodzaj) $('rodzaj').value = domyslnyRodzaj();
     if (!reczne.wnPismo) $('wnPismo').value = BOI.domyslnePismo($('rola').value, sad && sad.typ);
     if (!reczne.wnSposob && !wnOpis.sposob) $('wnSposob').value = admin ? 'organ' : 'poczta';
     var spr = sad && /^(BOI sprawdzone|Strona sądu sprawdzona)/.test(sad.zrodlo || '');
@@ -235,6 +234,16 @@
     ustawAdres();
     generuj();
     t.sizeTo('#content');
+  }
+
+  // Bez sygnatury okienko proponuje zapytanie o sygnaturę. Pytanie o prawomocność ma sens,
+  // gdy jest orzeczenie, karta leży w NAKAZ ZAPŁATY albo EGZEKUCJA lub zadanie dotyczy prawomocności,
+  // doręczenia albo klauzuli. W pozostałych przypadkach okienko proponuje ogólną wiadomość do BOI.
+  function domyslnyRodzaj() {
+    if (!pola.sygnatura) return 'sygnatura';
+    var l = BOI.norm(lista), n = BOI.norm(nazwaKarty);
+    if (pola.orzeczenie || /^(nakaz|egzek)/.test(l) || /prawomoc|klauzul|dorecz/.test(n)) return 'boi';
+    return 'boinowa';
   }
 
   // Zapamiętuje w karcie tylko dane, których nie ma w opisie karty.
@@ -273,6 +282,11 @@
   ]).then(function (r) {
     var karta = r[0], adresKarty = r[1] || '', zapamietane = r[3] || {};
     lista = (r[2] && r[2].name) || '';
+    nazwaKarty = karta.name || '';
+    // Przycisk „E-mail do wydziału” otwiera okienko od razu z wiadomością do wydziału.
+    var start = '';
+    try { start = t.arg('rodzaj') || ''; } catch (e) {}
+    if (start && BOI.RODZAJE[start]) { $('rodzaj').value = start; reczne.rodzaj = true; }
     pustyOpis = !String(karta.desc || '').trim() && !Object.keys(zapamietane).length;
     opis = BOI.parseOpis(karta.desc);
     pola = {};

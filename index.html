@@ -17,6 +17,12 @@
         callback: function (t) {
           return t.popup({ title: 'E-mail do BOI', url: './boi.html', height: 620 });
         }
+      }, {
+        icon: IKONA,
+        text: 'E-mail do wydziału',
+        callback: function (t) {
+          return t.popup({ title: 'E-mail do wydziału', url: './boi.html', args: { rodzaj: 'wydzial' }, height: 620 });
+        }
       }];
     }
   });

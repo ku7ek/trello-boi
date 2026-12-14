@@ -68,11 +68,19 @@
     var k = {};
     norm(tekst).split(/[^a-z]+/).forEach(function (w) {
       if (w.length < 3 || STOP[w]) return;
-      k[w.slice(0, 4)] = 1;
+      k[w] = 1;
     });
     return Object.keys(k);
   }
 
+  function wspolnyPoczatek(a, b) {
+    var i = 0;
+    while (i < a.length && i < b.length && a[i] === b[i]) i++;
+    return i;
+  }
+
+  // Dopasowanie po początkach słów (co najmniej 4 litery), dłuższy wspólny początek wygrywa:
+  // „Słupsku” trafia w SR w Słupsku, a nie w SR w Słupcy, „Łódź” trafia w „Łodzi”.
   function znajdzSad(tekst, sady) {
     if (!tekst) return null;
     var typ = typSadu(tekst);
@@ -80,11 +88,19 @@
     var najlepszy = null, wynik = 0;
     (sady || []).forEach(function (s) {
       if (typ && s.typ !== typ) return;
-      if (s.typ === 'NSA') { if (typ === 'NSA' && wynik < 100) { wynik = 100; najlepszy = s; } return; }
+      if (s.typ === 'NSA') { if (typ === 'NSA' && wynik < 1000) { wynik = 1000; najlepszy = s; } return; }
       var ks = s._k || (s._k = klucze(s.nazwa));
-      var traf = ks.filter(function (k) { return kt.indexOf(k) >= 0; }).length;
+      var pkt = 0, traf = 0, uzyte = {};
+      kt.forEach(function (u) {
+        var m = 0;
+        ks.forEach(function (c) {
+          var l = wspolnyPoczatek(u, c);
+          if (l >= 4 || (l === c.length && l === u.length)) { if (l > m) m = l; uzyte[c] = 1; }
+        });
+        if (m) { traf++; pkt += 10 + m; }
+      });
+      ks.forEach(function (c) { if (!uzyte[c]) pkt -= 3; });
       if (!traf) return;
-      var pkt = traf * 10 - (ks.length - traf);
       if (pkt > wynik) { wynik = pkt; najlepszy = s; }
     });
     return najlepszy;

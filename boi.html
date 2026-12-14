@@ -129,11 +129,11 @@
     var boi = BOI.wybierzBoi(sad, pola.wydzial, pola.boi);
     var uwagi = [];
 
-    if (!pola.sad) uwagi.push('Brak linii „Sąd:” w opisie karty. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
+    if (!pola.sad) uwagi.push('Linia „Sąd:” w opisie karty jest pusta albo jej brak. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
     else if (!sad && !boi.adres) uwagi.push('Sąd „' + pola.sad + '” nie jest jeszcze na liście. Adres BOI można wpisać w linii „BOI (jeśli inny niż z listy):” w opisie karty albo w polu „Do”.');
     if (sad && !boi.adres) uwagi.push('Ten sąd nie podaje adresu e-mail BOI dla tego wydziału. ' + (sad.uwagi || ''));
-    if (!pola.sygnatura) uwagi.push('Brak sygnatury w opisie karty.');
-    if ($('rodzaj').value === 'prawomocnosc' && !pola.orzeczenie) uwagi.push('Brak linii „Orzeczenie (rodzaj i data):” w opisie karty.');
+    if (!pola.sygnatura) uwagi.push('Linia „Sygnatura:” w opisie karty jest pusta.');
+    if ($('rodzaj').value === 'prawomocnosc' && !pola.orzeczenie) uwagi.push('Linia „Orzeczenie (rodzaj i data):” w opisie karty jest pusta.');
     ostrzez(uwagi);
 
     $('sad').innerHTML = sad

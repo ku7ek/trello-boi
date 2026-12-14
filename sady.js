@@ -579,7 +579,21 @@ window.SADY = [
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Lublinie",
 "boi": "boi@lublin.so.gov.pl",
-"zrodlo": "BOI sprawdzone na stronie sądu 13.12.2026: https://lublin.so.gov.pl/biuro-obslugi-interesantow-boi,m,mg,3,192"
+"zrodlo": "BOI sprawdzone na stronie sądu 13.12.2026: https://lublin.so.gov.pl/biuro-obslugi-interesantow-boi,m,mg,3,192",
+"wydzialyEmail": {
+"I": "w1.cywilny@lublin.so.gov.pl",
+"II": "w2.cywilny.odwolawczy@lublin.so.gov.pl",
+"III": "w3.cywilny.rodzinny@lublin.so.gov.pl",
+"IV": "w4.karny@lublin.so.gov.pl",
+"V": "w5.karny.odwolawczy@lublin.so.gov.pl",
+"VI": "w6.penitencjarny@lublin.so.gov.pl",
+"VIII": "w8.ubezpieczen@lublin.so.gov.pl",
+"IX": "w9.gospodarczy@lublin.so.gov.pl",
+"X": "w10.wizytacji@lublin.so.gov.pl",
+"XI": "w11.karny.odwolawczy@lublin.so.gov.pl",
+"XII": "w12.wlasnosci@lublin.so.gov.pl"
+},
+"wydzialyZrodlo": "adresy wydziałów sprawdzone na stronie sądu 14.12.2026: https://lublin.so.gov.pl/wydzialy,m,mg,193,228"
 },
 {
 "id": "sad-okregowy-w-nowym-saczu",

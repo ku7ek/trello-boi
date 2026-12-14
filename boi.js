@@ -167,7 +167,7 @@
   function wybierzWydzial(sad, wydzial, sygnatura) {
     if (!sad || !sad.wydzialyEmail) return { adres: '', zrodlo: '' };
     var r = rzymska(wydzial) || rzymska(sygnatura);
-    if (r && sad.wydzialyEmail[r]) return { adres: sad.wydzialyEmail[r], zrodlo: r + ' Wydział' };
+    if (r && sad.wydzialyEmail[r]) return { adres: sad.wydzialyEmail[r], zrodlo: r + ' Wydział, ' + (sad.wydzialyZrodlo ? 'adres sprawdzony na stronie sądu' : 'adres z dlajurysty.pl') };
     if (!r && sad.wydzialyEmail['_']) return { adres: sad.wydzialyEmail['_'], zrodlo: 'sekretariat sądu' };
     return { adres: '', zrodlo: '' };
   }

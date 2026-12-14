@@ -90,6 +90,25 @@
     return najlepszy;
   }
 
+  // Sygnatury sądów administracyjnych: „II SA/Wa 123/26” (WSA w Warszawie), „I OSK 45/26” (NSA).
+  var WSA_SYGN = { bk: 'bialy', bd: 'bydg', gd: 'gdan', gl: 'gliw', go: 'gorz', ke: 'kiel', kr: 'krak', lu: 'lubl',
+    ld: 'lodz', ol: 'olsz', op: 'opol', po: 'pozn', rz: 'rzes', sz: 'szcz', wa: 'wars', wr: 'wroc' };
+
+  function sadZSygnatury(sygnatura, sady) {
+    var s = norm(sygnatura);
+    var m = s.match(/\bs[a-z]{0,3}\/([a-z]{2})\b/);
+    if (m && WSA_SYGN[m[1]]) {
+      var k = WSA_SYGN[m[1]];
+      return (sady || []).filter(function (x) {
+        return x.typ === 'WSA' && norm(x.nazwa).split(/[^a-z]+/).some(function (w) { return w.indexOf(k) === 0; });
+      })[0] || null;
+    }
+    if (/\b(osk|fsk|gsk|oz|fz|gz|ops|fps|gps|ow|oss|fss|gss)\b/.test(s)) {
+      return (sady || []).filter(function (x) { return x.typ === 'NSA'; })[0] || null;
+    }
+    return null;
+  }
+
   function rzymska(wydzial) {
     var m = String(wydzial || '').trim().match(/^([IVXLC]+)\b/i);
     return m ? m[1].toUpperCase() : '';
@@ -186,7 +205,7 @@
   }
 
   var api = {
-    norm: norm, parseOpis: parseOpis, typSadu: typSadu, znajdzSad: znajdzSad,
+    norm: norm, parseOpis: parseOpis, typSadu: typSadu, znajdzSad: znajdzSad, sadZSygnatury: sadZSygnatury,
     wybierzBoi: wybierzBoi, wybierzWydzial: wybierzWydzial, rodzajOrzeczenia: rodzajOrzeczenia,
     zbudujWiadomosc: zbudujWiadomosc, mailto: mailto, ROLE: ROLE, RODZAJE: RODZAJE,
     ADRES_TESTOWY: ADRES_TESTOWY, EMAIL: EMAIL

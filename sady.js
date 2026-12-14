@@ -149,12 +149,137 @@ window.SADY = [
 "zrodlo": "BOI sprawdzone na stronie sądu 13.12.2026: https://wroclaw.sa.gov.pl"
 },
 {
+"id": "wsa-bialystok",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Białymstoku",
+"boi": "informacja@bialystok.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.bialystok.wsa.gov.pl"
+},
+{
+"id": "wsa-bydgoszcz",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Bydgoszczy",
+"boi": "informacja@bydgoszcz.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://www.bydgoszcz.wsa.gov.pl"
+},
+{
+"id": "wsa-gdansk",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Gdańsku",
+"boi": "informacja@gdansk.wsa.gov.pl",
+"wydzialyEmail": {
+"I": "wydzial.pierwszy@gdansk.wsa.gov.pl",
+"II": "wydzial.drugi@gdansk.wsa.gov.pl",
+"III": "wydzial.trzeci@gdansk.wsa.gov.pl"
+},
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://www.bip.gdansk.wsa.gov.pl"
+},
+{
+"id": "wsa-gliwice",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Gliwicach",
+"boi": "wis@gliwice.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://www.gliwice.wsa.gov.pl"
+},
+{
+"id": "wsa-gorzow",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Gorzowie Wielkopolskim",
+"boi": "wis@gorzow.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gorzow.wsa.gov.pl"
+},
+{
+"id": "wsa-kielce",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Kielcach",
+"boi": "sad@kielce.wsa.gov.pl",
+"uwagi": "Sąd podaje jeden ogólny adres e-mail, także do obsługi interesantów.",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kielce.wsa.gov.pl"
+},
+{
+"id": "wsa-krakow",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Krakowie",
+"boi": "informacja@krakow.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.krakow.wsa.gov.pl"
+},
+{
 "id": "wsa-lodz",
 "typ": "WSA",
 "nazwa": "Wojewódzki Sąd Administracyjny w Łodzi",
 "boi": "wydzialinformacji@lodz.wsa.gov.pl",
-"uwagi": "Adres Wydziału Informacji Sądowej ze strony sądu.",
+"uwagi": "Adres Wydziału Informacji Sądowej.",
 "zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lodz.wsa.gov.pl"
+},
+{
+"id": "wsa-lublin",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Lublinie",
+"boi": "wydzial.informacji@lublin.wsa.gov.pl",
+"wydzialyEmail": {
+"I": "wydzial.pierwszy@lublin.wsa.gov.pl",
+"II": "wydzial.drugi@lublin.wsa.gov.pl",
+"III": "wydzial.trzeci@lublin.wsa.gov.pl"
+},
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lublin.wsa.gov.pl"
+},
+{
+"id": "wsa-olsztyn",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Olsztynie",
+"boi": "informacja@olsztyn.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.olsztyn.wsa.gov.pl"
+},
+{
+"id": "wsa-opole",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Opolu",
+"boi": "wis@opole.wsa.gov.pl",
+"wydzialyEmail": {
+"I": "wydzial.pierwszy@opole.wsa.gov.pl"
+},
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.opole.wsa.gov.pl"
+},
+{
+"id": "wsa-poznan",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Poznaniu",
+"boi": "wis@poznan.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.wsa.poznan.pl"
+},
+{
+"id": "wsa-rzeszow",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Rzeszowie",
+"boi": "wis@rzeszow.wsa.gov.pl",
+"wydzialyEmail": {
+"I": "wydzial_i@rzeszow.wsa.gov.pl",
+"II": "wydzial_ii@rzeszow.wsa.gov.pl"
+},
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://www.bip.rzeszow.wsa.gov.pl"
+},
+{
+"id": "wsa-szczecin",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Szczecinie",
+"boi": "info@szczecin.wsa.gov.pl",
+"uwagi": "Adres „Informacja o sprawach w toku i właściwości Sądu”.",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.szczecin.wsa.gov.pl"
+},
+{
+"id": "wsa-warszawa",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny w Warszawie",
+"boi": "informacja@warszawa.wsa.gov.pl",
+"uwagi": "Adres „Informacja w sprawach”.",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.warszawa.wsa.gov.pl"
+},
+{
+"id": "wsa-wroclaw",
+"typ": "WSA",
+"nazwa": "Wojewódzki Sąd Administracyjny we Wrocławiu",
+"boi": "informacja@wroclaw.wsa.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.wroclaw.wsa.gov.pl"
 },
 {
 "id": "sad-okregowy-w-bialymstoku",

@@ -104,7 +104,7 @@
     $('do').value = a.adres || '';
     $('doZrodlo').textContent = a.zrodlo ? 'Źródło adresu: ' + a.zrodlo + '.' : '';
     var uwagi = [];
-    if (!pola.sad) uwagi.push('Linia „Sąd:” w opisie karty jest pusta albo jej brak. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
+    if (!pola.sad && !sad) uwagi.push('Linia „Sąd:” w opisie karty jest pusta albo jej brak. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
     else if (!sad) uwagi.push('Sąd „' + pola.sad + '” nie jest jeszcze na liście. Adres można wpisać w polu „Do”.');
     if (sad && !a.adres) uwagi.push($('rodzaj').value === 'wydzial'
       ? 'Lista nie zawiera jeszcze adresu e-mail tego wydziału. Adres można wpisać w polu „Do”.'
@@ -141,7 +141,7 @@
     var karta = r[0], adresKarty = r[1] || '';
     lista = (r[2] && r[2].name) || '';
     pola = BOI.parseOpis(karta.desc);
-    sad = BOI.znajdzSad(pola.sad, window.SADY);
+    sad = BOI.znajdzSad(pola.sad, window.SADY) || BOI.sadZSygnatury(pola.sygnatura, window.SADY);
     boi = BOI.wybierzBoi(sad, pola.wydzial, pola.boi, pola.sygnatura);
     wydz = BOI.wybierzWydzial(sad, pola.wydzial, pola.sygnatura);
     if (!wydz.adres && boi.adres) wydz = { adres: boi.adres, zrodlo: 'BOI, bo sąd nie podaje adresu tego wydziału', zastepczy: true };

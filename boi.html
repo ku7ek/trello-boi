@@ -33,16 +33,16 @@
 
   <div class="row">
     <div>
-      <label for="rodzaj">Sprawa</label>
+      <label for="rodzaj">Wiadomość</label>
       <select id="rodzaj"></select>
     </div>
     <div>
-      <label for="rola">Kancelaria działa jako</label>
+      <label for="rola">Pełnomocnik</label>
       <select id="rola">
-        <option value="powoda">pełnomocnik powoda</option>
-        <option value="pozwanego">pełnomocnik pozwanego</option>
-        <option value="wierzyciela">pełnomocnik wierzyciela</option>
-        <option value="dluznika">pełnomocnik dłużnika</option>
+        <option value="powodowej">strony powodowej</option>
+        <option value="pozwanej">strony pozwanej</option>
+        <option value="skarzacej">strony skarżącej</option>
+        <option value="wierzyciela">wierzyciela</option>
       </select>
     </div>
   </div>
@@ -78,7 +78,7 @@
   'use strict';
   var t = window.TrelloPowerUp.iframe();
   var $ = function (id) { return document.getElementById(id); };
-  var pola = {}, sad = null, edytowana = false;
+  var pola = {}, sad = null, edytowana = false, lista = '', boi = {}, wydz = {};
 
   Object.keys(BOI.RODZAJE).forEach(function (k) {
     var o = document.createElement('option');
@@ -99,8 +99,22 @@
     $('wyslij').href = BOI.mailto($('do').value.trim(), $('udw').value.trim(), $('temat').value, $('tresc').value);
   }
 
+  function ustawAdres() {
+    var a = $('rodzaj').value === 'wydzial' ? wydz : boi;
+    $('do').value = a.adres || '';
+    $('doZrodlo').textContent = a.zrodlo ? 'Źródło adresu: ' + a.zrodlo + '.' : '';
+    var uwagi = [];
+    if (!pola.sad) uwagi.push('Linia „Sąd:” w opisie karty jest pusta albo jej brak. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
+    else if (!sad) uwagi.push('Sąd „' + pola.sad + '” nie jest jeszcze na liście. Adres można wpisać w polu „Do”.');
+    if (sad && !a.adres) uwagi.push($('rodzaj').value === 'wydzial'
+      ? 'Lista nie zawiera jeszcze adresu e-mail tego wydziału. Adres można wpisać w polu „Do”.'
+      : 'Ten sąd nie podaje adresu e-mail BOI dla tego wydziału. ' + (sad.uwagi || ''));
+    if (!pola.sygnatura) uwagi.push('Linia „Sygnatura:” w opisie karty jest pusta.');
+    ostrzez(uwagi);
+  }
+
   function generuj() {
-    var m = BOI.zbudujWiadomosc(pola, $('rola').value, $('rodzaj').value, sad && sad.nazwa);
+    var m = BOI.zbudujWiadomosc(pola, { rola: $('rola').value, rodzaj: $('rodzaj').value, lista: lista, typ: sad && sad.typ });
     $('temat').value = m.temat;
     if (!edytowana) $('tresc').value = m.tresc;
     odswiezLink();
@@ -121,36 +135,29 @@
 
   Promise.all([
     t.card('id', 'name', 'desc'),
-    t.get('card', 'shared', 'cardEmail')
+    t.get('card', 'shared', 'cardEmail'),
+    t.list('name').catch(function () { return { name: '' }; })
   ]).then(function (r) {
     var karta = r[0], adresKarty = r[1] || '';
+    lista = (r[2] && r[2].name) || '';
     pola = BOI.parseOpis(karta.desc);
     sad = BOI.znajdzSad(pola.sad, window.SADY);
-    var boi = BOI.wybierzBoi(sad, pola.wydzial, pola.boi);
-    var uwagi = [];
-
-    if (!pola.sad) uwagi.push('Linia „Sąd:” w opisie karty jest pusta albo jej brak. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
-    else if (!sad && !boi.adres) uwagi.push('Sąd „' + pola.sad + '” nie jest jeszcze na liście. Adres BOI można wpisać w linii „BOI (jeśli inny niż z listy):” w opisie karty albo w polu „Do”.');
-    if (sad && !boi.adres) uwagi.push('Ten sąd nie podaje adresu e-mail BOI dla tego wydziału. ' + (sad.uwagi || ''));
-    if (!pola.sygnatura) uwagi.push('Linia „Sygnatura:” w opisie karty jest pusta.');
-    if ($('rodzaj').value === 'prawomocnosc' && !pola.orzeczenie) uwagi.push('Linia „Orzeczenie (rodzaj i data):” w opisie karty jest pusta.');
-    ostrzez(uwagi);
-
+    boi = BOI.wybierzBoi(sad, pola.wydzial, pola.boi);
+    wydz = BOI.wybierzWydzial(sad, pola.wydzial);
+    if (sad && (sad.typ === 'WSA' || sad.typ === 'NSA')) $('rola').value = 'skarzacej';
     $('sad').innerHTML = sad
       ? '<span class="ok">✓</span> ' + sad.nazwa + (pola.wydzial ? ', ' + pola.wydzial : '')
       : (pola.sad ? pola.sad : '');
-    $('do').value = boi.adres;
-    $('doZrodlo').textContent = boi.zrodlo ? 'Źródło adresu: ' + boi.zrodlo + '.' : '';
     $('udw').value = adresKarty;
     if (!adresKarty) $('cardEmailBox').style.display = 'block';
-
+    ustawAdres();
     generuj();
     return t.sizeTo('#content');
   }).catch(function (e) {
     ostrzez(['Błąd odczytu karty: ' + (e && e.message ? e.message : e)]);
   });
 
-  $('rodzaj').addEventListener('change', function () { edytowana = false; generuj(); });
+  $('rodzaj').addEventListener('change', function () { edytowana = false; ustawAdres(); generuj(); t.sizeTo('#content'); });
   $('rola').addEventListener('change', function () { edytowana = false; generuj(); });
   $('tresc').addEventListener('input', function () { edytowana = true; odswiezLink(); });
   ['do', 'udw', 'temat'].forEach(function (id) { $(id).addEventListener('input', odswiezLink); });

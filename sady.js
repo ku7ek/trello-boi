@@ -1,5 +1,5 @@
-/* Lista sądów z adresami BOI sprawdzonymi na stronach sądów (13.12.2026).
-   Na razie tylko sądy używane w kancelarii. Pozostałe sądy zostaną dopisane po weryfikacji. */
+/* Lista sądów: adresy BOI i wydziałów. BOI sprawdzone na stronach sądów 13.12.2026 (sądy używane w kancelarii).
+   Pozostałe sądy oraz WSA i NSA zostaną dopisane po weryfikacji. */
 window.SADY = [
  {
   "id": "lodz-srodmiescie",
@@ -8,7 +8,17 @@ window.SADY = [
   "nazwa": "Sąd Rejonowy dla Łodzi-Śródmieścia w Łodzi",
   "boi": "boi@lodz.sr.gov.pl",
   "dzielnica": "srodmiesc",
-  "zrodlo": "https://lodz.sr.gov.pl"
+  "zrodlo": "https://lodz.sr.gov.pl",
+  "wydzialyEmail": {
+   "I": "1.cywilny@lodz.sr.gov.pl",
+   "II": "2.cywilny@lodz.sr.gov.pl",
+   "XII": "12.gospodarczy@lodz.sr.gov.pl",
+   "XIV": "14.gospodarczy@lodz.sr.gov.pl",
+   "XVI": "16.kw@lodz.sr.gov.pl",
+   "XVIII": "18.cywilny@lodz.sr.gov.pl",
+   "XX": "20.gospodarczy@lodz.sr.gov.pl"
+  },
+  "wydzialyZrodlo": "dlajurysty.pl (stan 26.10.2026), do sprawdzenia na stronie sądu"
  },
  {
   "id": "lodz-widzew",
@@ -115,6 +125,9 @@ window.SADY = [
    "VI": "w6@lublin-zachod.sr.gov.pl"
   },
   "uwagi": "BOI nie publikuje adresu e-mail. VI Wydział Cywilny (e-Sąd, EPU): w6@lublin-zachod.sr.gov.pl.",
-  "zrodlo": "https://www.lublin-zachod.sr.gov.pl/vi-wydzial-cywilny-e-sad,m,mg,228,333"
+  "zrodlo": "https://www.lublin-zachod.sr.gov.pl/vi-wydzial-cywilny-e-sad,m,mg,228,333",
+  "wydzialyEmail": {
+   "VI": "w6@lublin-zachod.sr.gov.pl"
+  }
  }
 ];

@@ -1,14 +1,6 @@
-/* Logika Power-Upa „E-mail do BOI”: odczyt opisu karty, wybór sądu i adresu BOI, treść wiadomości. */
+/* Logika Power-Upa „E-mail do BOI”: odczyt opisu karty, wybór sądu, adres BOI albo wydziału, treść wiadomości. */
 (function (root) {
   'use strict';
-
-  var PODPIS = [
-    'Z poważaniem',
-    'r. pr. Łukasz Kuniewski',
-    'Kancelaria Radcy Prawnego',
-    'ul. Piotrkowska 132/53, 90-062 Łódź',
-    'kancelaria@kuniewski.pl'
-  ].join('\n');
 
   var ADRES_TESTOWY = 'kancelaria@kuniewski.pl';
 
@@ -49,7 +41,7 @@
       if (!wartosc) return;
       for (var k = 0; k < POLA.length; k++) {
         var klucz = POLA[k][0], wzor = POLA[k][1];
-        if (etykieta === wzor || etykieta.indexOf(wzor + ' ') === 0 || etykieta.indexOf(wzor + ' (') === 0) {
+        if (etykieta === wzor || etykieta.indexOf(wzor + ' ') === 0) {
           if (!wynik[klucz]) wynik[klucz] = wartosc;
           return;
         }
@@ -60,6 +52,8 @@
 
   function typSadu(tekst) {
     var n = ' ' + norm(tekst).replace(/[.,]/g, ' ') + ' ';
+    if (/naczeln| nsa /.test(n)) return 'NSA';
+    if (/administrac|wojewodzk| wsa /.test(n)) return 'WSA';
     if (/apelac| sa /.test(n)) return 'SA';
     if (/okreg| so /.test(n)) return 'SO';
     if (/rejon| sr /.test(n)) return 'SR';
@@ -73,7 +67,8 @@
     var najlepszy = null, wynik = -1;
     (sady || []).forEach(function (s) {
       if (typ && s.typ !== typ) return;
-      if (n.indexOf(s.miasto) < 0) return;
+      if (s.typ === 'NSA') { if (typ === 'NSA' && 2 > wynik) { wynik = 2; najlepszy = s; } return; }
+      if (!s.miasto || n.indexOf(s.miasto) < 0) return;
       var pkt = 1;
       if (s.dzielnica) {
         if (n.indexOf(s.dzielnica) < 0) return;
@@ -111,52 +106,58 @@
     return { adres: '', zrodlo: '' };
   }
 
-  function rodzajNijaki(orzeczenie) {
-    return /^(postanowienie|zarzadzenie|orzeczenie)\b/.test(norm(orzeczenie));
+  function wybierzWydzial(sad, wydzial) {
+    if (!sad || !sad.wydzialyEmail) return { adres: '', zrodlo: '' };
+    var r = rzymska(wydzial);
+    if (r && sad.wydzialyEmail[r]) return { adres: sad.wydzialyEmail[r], zrodlo: r + ' Wydział' };
+    if (!r && sad.wydzialyEmail['_']) return { adres: sad.wydzialyEmail['_'], zrodlo: 'sekretariat sądu' };
+    return { adres: '', zrodlo: '' };
+  }
+
+  function rodzajOrzeczenia(lista, p, typ) {
+    var l = norm(lista);
+    if (typ === 'WSA' || typ === 'NSA') return 'wyrok';
+    if (l.indexOf('nakaz') === 0) return 'nakaz zapłaty';
+    if (l.indexOf('spor') === 0) return 'wyrok';
+    var o = norm(p.orzeczenie);
+    if (/^nakaz/.test(o)) return 'nakaz zapłaty';
+    if (/^wyrok/.test(o)) return 'wyrok';
+    if (/^postanowienie/.test(o)) return 'postanowienie';
+    return '';
   }
 
   var ROLE = {
-    powoda: 'pełnomocnik powoda',
-    pozwanego: 'pełnomocnik pozwanego',
-    wierzyciela: 'pełnomocnik wierzyciela',
-    dluznika: 'pełnomocnik dłużnika'
+    powodowej: { kto: 'strony powodowej', druga: 'stronie pozwanej', etykieta: 'pełnomocnik strony powodowej' },
+    pozwanej: { kto: 'strony pozwanej', druga: 'stronie powodowej', etykieta: 'pełnomocnik strony pozwanej' },
+    skarzacej: { kto: 'strony skarżącej', druga: 'organowi', etykieta: 'pełnomocnik strony skarżącej' },
+    wierzyciela: { kto: 'wierzyciela', druga: 'dłużnikowi', etykieta: 'pełnomocnik wierzyciela' }
   };
 
   var RODZAJE = {
-    prawomocnosc: 'Prawomocność orzeczenia',
-    doreczenie: 'Doręczenie orzeczenia pozwanemu',
-    klauzula: 'Klauzula wykonalności',
-    stan: 'Stan sprawy'
+    boi: 'BOI: prawomocność i doręczenie',
+    wydzial: 'Wydział: nowa wiadomość'
   };
 
-  function zbudujWiadomosc(p, rola, rodzaj, nazwaSadu) {
+  function zbudujWiadomosc(p, o) {
+    o = o || {};
     var sygn = p.sygnatura || '[sygnatura]';
-    var kto = ROLE[rola] || ROLE.powoda;
-    var orz = p.orzeczenie || '';
-    var nijaki = orz ? rodzajNijaki(orz) : true;
-    var orzTekst = orz || 'wydane w sprawie orzeczenie';
-    var strony = (p.powod && p.pozwany) ? ' (powód: ' + p.powod + ', strona pozwana: ' + p.pozwany + ')' : '';
-    var temat, prosba;
-    if (rodzaj === 'doreczenie') {
-      temat = 'Sygn. akt ' + sygn + ' – zapytanie o doręczenie orzeczenia';
-      prosba = 'uprzejmie prosi o informację, czy i kiedy ' + orzTekst + ' ' +
-        (nijaki ? 'zostało doręczone' : 'został doręczony') + ' pozwanemu.';
-    } else if (rodzaj === 'klauzula') {
-      temat = 'Sygn. akt ' + sygn + ' – zapytanie o klauzulę wykonalności';
-      prosba = 'uprzejmie prosi o informację, czy wniosek o nadanie klauzuli wykonalności został rozpoznany i czy tytuł wykonawczy został wysłany.';
-    } else if (rodzaj === 'stan') {
-      temat = 'Sygn. akt ' + sygn + ' – zapytanie o stan sprawy';
-      prosba = 'uprzejmie prosi o informację o aktualnym stanie sprawy, w szczególności o wydanych orzeczeniach i wyznaczonych terminach.';
-    } else {
-      temat = 'Sygn. akt ' + sygn + ' – zapytanie o prawomocność orzeczenia';
-      prosba = 'uprzejmie prosi o informację, czy ' + orzTekst + ' ' +
-        (nijaki ? 'jest prawomocne' : 'jest prawomocny') + ', a jeśli tak, od jakiej daty.';
+    var rola = ROLE[o.rola] || ROLE.powodowej;
+    if (o.rodzaj === 'wydzial') {
+      return {
+        temat: sygn,
+        tresc: 'Dzień dobry,\n\njako pełnomocnik ' + rola.kto + ' w sprawie o sygn. akt ' + sygn + ' '
+      };
     }
-    var naglowek = [nazwaSadu || p.sad || '', p.wydzial || '', 'Sygn. akt ' + sygn]
-      .filter(function (x) { return x; }).join('\n');
-    var tresc = naglowek + '\n\nSzanowni Państwo,\n\n' +
-      'w sprawie o sygn. akt ' + sygn + strony + ' ' + kto + ' ' + prosba + '\n\n' + PODPIS;
-    return { temat: temat, tresc: tresc };
+    var strony = (p.powod && p.pozwany) ? ', ' + p.powod + ' - ' + p.pozwany : '';
+    var orz = rodzajOrzeczenia(o.lista, p, o.typ);
+    return {
+      temat: sygn + strony + ' | zapytanie o prawomocność',
+      tresc: 'Dzień dobry,\n\n' +
+        'jako pełnomocnik ' + rola.kto + ' w sprawie o sygn. akt ' + sygn +
+        ' uprzejmie proszę o informację, czy wydane w sprawie orzeczenie' + (orz ? ' – ' + orz : '') + ':\n\n' +
+        '1. jest prawomocne, a jeśli tak, od jakiej daty;\n' +
+        '2. proszę także o informację, kiedy doręczono orzeczenie ' + rola.druga + '.'
+    };
   }
 
   function mailto(do_, udw, temat, tresc) {
@@ -169,7 +170,8 @@
 
   var api = {
     norm: norm, parseOpis: parseOpis, typSadu: typSadu, znajdzSad: znajdzSad,
-    wybierzBoi: wybierzBoi, zbudujWiadomosc: zbudujWiadomosc, mailto: mailto, ROLE: ROLE, RODZAJE: RODZAJE,
+    wybierzBoi: wybierzBoi, wybierzWydzial: wybierzWydzial, rodzajOrzeczenia: rodzajOrzeczenia,
+    zbudujWiadomosc: zbudujWiadomosc, mailto: mailto, ROLE: ROLE, RODZAJE: RODZAJE,
     ADRES_TESTOWY: ADRES_TESTOWY, EMAIL: EMAIL
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

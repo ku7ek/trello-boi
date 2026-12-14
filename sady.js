@@ -42,7 +42,7 @@ window.SADY = [
 "wydzialyEmail": {
 "IV": "aneta.jarzabek@katowice.sa.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://katowice.sa.gov.pl"
 },
 {
 "id": "sad-apelacyjny-w-krakowie",
@@ -335,7 +335,7 @@ window.SADY = [
 "VI": "vi.wydzial.cywilny.odwolawczy@czestochowa.so.gov.pl",
 "VII": "vii.wydzial.karny.odwolawczy@czestochowa.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://czestochowa.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-elblagu",
@@ -421,7 +421,7 @@ window.SADY = [
 "VI": "w.karny.odw@jelenia-gora.so.gov.pl",
 "VII": "w.pracy.ubezpieczen@jelenia-gora.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://jelenia-gora.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-kaliszu",
@@ -435,7 +435,7 @@ window.SADY = [
 "IV": "karny4@kalisz.so.gov.pl",
 "V": "pracy5@kalisz.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kalisz.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-katowicach",
@@ -464,7 +464,7 @@ window.SADY = [
 "XXII": "w22w@katowice.so.gov.pl",
 "XXIV": "w24wi@katowice.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://katowice.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-kielcach",
@@ -480,7 +480,7 @@ window.SADY = [
 "VII": "vii.gospodarczy@kielce.so.gov.pl",
 "IX": "ix.karny@kielce.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kielce.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-koninie",
@@ -491,7 +491,7 @@ window.SADY = [
 "I": "cywilny@konin.so.gov.pl",
 "III": "pus@konin.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://konin.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-koszalinie",
@@ -506,14 +506,14 @@ window.SADY = [
 "V": "w.karny.o@koszalin.so.gov.pl",
 "VII": "w.cywilny.o@koszalin.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://koszalin.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-krakowie",
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Krakowie",
 "boi": "informacja@krakow.so.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krakow.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-krosnie",
@@ -523,7 +523,7 @@ window.SADY = [
 "wydzialyEmail": {
 "II": "wkarny@krosno.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krosno.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-legnicy",
@@ -538,7 +538,7 @@ window.SADY = [
 "V": "wydzial.pracy.ubezpieczen@legnica.so.gov.pl",
 "VI": "wydzial.gospodarczy@legnica.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://legnica.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-lodzi",
@@ -570,7 +570,9 @@ window.SADY = [
 "II": "wkarny@lomza.so.gov.pl",
 "III": "wpius@lomza.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://lomza.so.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI."
 },
 {
 "id": "sad-okregowy-w-lublinie",
@@ -590,7 +592,7 @@ window.SADY = [
 "III": "wydzialodwolawczyso@nowysacz.so.gov.pl",
 "IV": "wydzialpracyso@nowysacz.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://nowysacz.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-olsztynie",
@@ -607,7 +609,7 @@ window.SADY = [
 "VII": "karny.odwolawczy@olsztyn.so.gov.pl",
 "IX": "cywilny.odwolawczy@olsztyn.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://olsztyn.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-opolu",
@@ -622,7 +624,7 @@ window.SADY = [
 "VI": "gospodarczy@opole.so.gov.pl",
 "VII": "karny.odwolawczy@opole.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://opole.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-ostrolece",
@@ -634,7 +636,7 @@ window.SADY = [
 "II": "wydzial.karny@ostroleka.so.gov.pl",
 "III": "wydzial.pracy@ostroleka.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ostroleka.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-piotrkowie-trybunalskim",
@@ -648,7 +650,7 @@ window.SADY = [
 "IV": "ivkarny@piotrkow-tryb.so.gov.pl",
 "V": "vpracy@piotrkow-tryb.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://piotrkow-tryb.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-plocku",
@@ -688,22 +690,19 @@ window.SADY = [
 "XVIII": "wydzial18@poznan.so.gov.pl",
 "XIX": "wydzial19@poznan.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://poznan.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-przemyslu",
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Przemyślu",
 "boi": "biuro@przemysl.so.gov.pl",
-"boiInne": [
-"sad@przemysl.so.gov.pl"
-],
 "wydzialyEmail": {
 "I": "cywilny@przemysl.so.gov.pl",
 "II": "karny@przemysl.so.gov.pl",
 "III": "pracy@przemysl.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://przemysl.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-radomiu",
@@ -718,14 +717,16 @@ window.SADY = [
 "V": "karny.odwolawczy@radom.so.gov.pl",
 "VI": "wpius@radom.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://radom.so.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI. Strona podaje: so.radom@radom.so.gov.pl."
 },
 {
 "id": "sad-okregowy-w-rybniku",
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Rybniku",
 "boi": "boi@rybnik.so.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://rybnik.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-rzeszowie",
@@ -739,7 +740,7 @@ window.SADY = [
 "IV": "ube@rzeszow.so.gov.pl",
 "V": "vcyw@rzeszow.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://rzeszow.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-siedlcach",
@@ -752,7 +753,7 @@ window.SADY = [
 "IV": "wpius@siedlce.so.gov.pl",
 "V": "cywilny2@siedlce.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://siedlce.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-sieradzu",
@@ -764,7 +765,7 @@ window.SADY = [
 "II": "karny@sieradz.so.gov.pl",
 "IV": "ubezpieczenia@sieradz.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sieradz.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-slupsku",
@@ -778,17 +779,21 @@ window.SADY = [
 "V": "wydzial_5@slupsk.so.gov.pl",
 "VI": "wydzial_6@slupsk.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://slupsk.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-sosnowcu",
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Sosnowcu",
-"boi": "boi.karny@sosnowiec.so.gov.pl",
-"boiInne": [
-"boi.cywilny@sosnowiec.so.gov.pl"
-],
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"boi": "boi.cywilny@sosnowiec.so.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sosnowiec.so.gov.pl",
+"reguly": [
+{
+"wydzial": "karn",
+"sygn": "^(K|W)",
+"boi": "boi.karny@sosnowiec.so.gov.pl"
+}
+]
 },
 {
 "id": "sad-okregowy-w-suwalkach",
@@ -800,7 +805,7 @@ window.SADY = [
 "II": "karny@suwalki.so.gov.pl",
 "III": "pracy@suwalki.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://suwalki.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-swidnicy",
@@ -815,17 +820,13 @@ window.SADY = [
 "V": "wydzial.penitencjarny@swidnica.so.gov.pl",
 "VII": "wydzial.pracy@swidnica.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://swidnica.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-szczecinie",
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Szczecinie",
 "boi": "boi@szczecin.so.gov.pl",
-"boiInne": [
-"boi2@szczecin.so.gov.pl",
-"boi3@szczecin.so.gov.pl"
-],
 "wydzialyEmail": {
 "I": "wydzial1c@szczecin.so.gov.pl",
 "II": "wydzial2c@szczecin.so.gov.pl",
@@ -836,7 +837,12 @@ window.SADY = [
 "VIII": "wydzial8g@szczecin.so.gov.pl",
 "X": "wydzial10r@szczecin.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://szczecin.so.gov.pl",
+"boiInne": [
+"boi2@szczecin.so.gov.pl",
+"boi3@szczecin.so.gov.pl"
+],
+"uwagi": "Sąd ma kilka adresów BOI dla różnych budynków."
 },
 {
 "id": "sad-okregowy-w-tarnobrzegu",
@@ -848,7 +854,7 @@ window.SADY = [
 "II": "karny@tarnobrzeg.so.gov.pl",
 "III": "pracy@tarnobrzeg.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tarnobrzeg.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-tarnowie",
@@ -862,7 +868,7 @@ window.SADY = [
 "IV": "so_wydz4@tarnow.so.gov.pl",
 "V": "so_wydz5@tarnow.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tarnow.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-toruniu",
@@ -878,7 +884,7 @@ window.SADY = [
 "VIII": "cywilny_odwolawczy@torun.so.gov.pl",
 "IX": "karny_odwolawczy@torun.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://torun.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-warszawie",
@@ -910,7 +916,7 @@ window.SADY = [
 "typ": "SO",
 "nazwa": "Sąd Okręgowy w Zamościu",
 "boi": "boi@zamosc.so.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zamosc.so.gov.pl"
 },
 {
 "id": "sad-okregowy-w-zielonej-gorze",
@@ -926,7 +932,7 @@ window.SADY = [
 "VII": "wydzial7@zielona-gora.so.gov.pl",
 "VIII": "wydzial8@zielona-gora.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zielona-gora.so.gov.pl"
 },
 {
 "id": "sad-okregowy-warszawa-praga-w-warszawie",
@@ -943,7 +949,7 @@ window.SADY = [
 "VII": "7pracy@warszawapraga.so.gov.pl",
 "VIII": "8wpenitencjarny@warszawapraga.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawapraga.so.gov.pl"
 },
 {
 "id": "sad-okregowy-we-wloclawku",
@@ -955,7 +961,7 @@ window.SADY = [
 "II": "w.karny@wloclawek.so.gov.pl",
 "IV": "w.pracyius@wloclawek.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wloclawek.so.gov.pl"
 },
 {
 "id": "sad-okregowy-we-wroclawiu",
@@ -973,7 +979,7 @@ window.SADY = [
 "XII": "xiicywilny@wroclaw.so.gov.pl",
 "XIII": "xiiirodzinny@wroclaw.so.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wroclaw.so.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-krakowa-krowodrzy-w-krakowie",
@@ -985,7 +991,7 @@ window.SADY = [
 "II": "wydzial.2karny@krakow-krowodrza.sr.gov.pl",
 "III": "wydzial.3rodzinny@krakow-krowodrza.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krakow-krowodrza.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-krakowa-nowej-huty-w-krakowie",
@@ -999,7 +1005,7 @@ window.SADY = [
 "III": "iiirodzinny@krakow-nowahuta.sr.gov.pl",
 "IV": "ivpracy@krakow-nowahuta.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krakow-nowahuta.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-krakowa-podgorza-w-krakowie",
@@ -1013,16 +1019,13 @@ window.SADY = [
 "IV": "4ks.wieczyste@krakow-podgorze.sr.gov.pl",
 "XII": "12cywilny@krakow-podgorze.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krakow-podgorze.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-krakowa-srodmiescia-w-krakowie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie",
 "boi": "informacja@krakow-sr.sr.gov.pl",
-"boiInne": [
-"informacja@krakow-sr.sr.gov.pl"
-],
 "wydzialyEmail": {
 "I": "w1c@krakow-sr.sr.gov.pl",
 "II": "w2k@krakow-sr.sr.gov.pl",
@@ -1035,7 +1038,7 @@ window.SADY = [
 "XI": "w11krs@krakow-sr.sr.gov.pl",
 "XII": "w12krs@krakow-sr.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krakow-sr.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-lodzi-srodmiescia-w-lodzi",
@@ -1091,10 +1094,6 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla miasta stołecznego Warszawy w Warszawie",
 "boi": "boi_marszalkowska@warszawa.sr.gov.pl",
-"boiInne": [
-"boi_krsczerniakowska@warszawa.sr.gov.pl",
-"boi_czerniakowska@warszawa.sr.gov.pl"
-],
 "wydzialy": {
 "I": "boi_marszalkowska@warszawa.sr.gov.pl",
 "II": "boi_marszalkowska@warszawa.sr.gov.pl",
@@ -1112,30 +1111,33 @@ window.SADY = [
 "wydzialyEmail": {
 "XI": "xirz@warszawa.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawa.sr.gov.pl",
+"boiInne": [
+"boi_czerniakowska@warszawa.sr.gov.pl",
+"boi_krsczerniakowska@warszawa.sr.gov.pl",
+"boixiikrs@warszawa.sr.gov.pl"
+],
+"uwagi": "Sąd ma osobne BOI w budynkach przy ul. Marszałkowskiej i Czerniakowskiej oraz osobne BOI dla wydziałów KRS."
 },
 {
 "id": "sad-rejonowy-dla-warszawy-pragi-polnoc-w-warszawie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla Warszawy Pragi-Północ w Warszawie",
 "boi": "boi@warszawapraga-pln.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawapraga-pln.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-warszawy-pragi-poludnie-w-warszawie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla Warszawy Pragi-Południe w Warszawie",
 "boi": "boi2@warszawa-pragapoludnie.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawa-pragapoludnie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-warszawy-mokotowa-w-warszawie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla Warszawy-Mokotowa w Warszawie",
 "boi": "boi2@mokotow.sr.gov.pl",
-"boiInne": [
-"boi@mokotow.sr.gov.pl"
-],
 "wydzialyEmail": {
 "I": "kier1cywilny@mokotow.sr.gov.pl",
 "II": "kier2cywilny@mokotow.sr.gov.pl",
@@ -1151,7 +1153,11 @@ window.SADY = [
 "XIV": "kier14karny@mokotow.sr.gov.pl",
 "XVI": "kier16cywilny@mokotow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://mokotow.sr.gov.pl",
+"boiInne": [
+"boi@mokotow.sr.gov.pl"
+],
+"uwagi": "Sąd podaje dwa adresy BOI."
 },
 {
 "id": "sad-rejonowy-dla-warszawy-srodmiescia-w-warszawie",
@@ -1163,21 +1169,21 @@ window.SADY = [
 "V": "5k@warszawa-srodmiescie.sr.gov.pl",
 "X": "10k@warszawa-srodmiescie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawa-srodmiescie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-warszawy-woli-w-warszawie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla Warszawy-Woli w Warszawie",
 "boi": "boi@warszawa-wola.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawa-wola.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-warszawy-zoliborza-w-warszawie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy dla Warszawy-Żoliborza w Warszawie",
 "boi": "boi@warszawa-zoliborz.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://warszawa-zoliborz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-wroclawia-fabrycznej-we-wroclawiu",
@@ -1199,7 +1205,7 @@ window.SADY = [
 "XIV": "xivcywilny@wroclaw-fabryczna.sr.gov.pl",
 "XV": "xvgospodarczy@wroclaw-fabryczna.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wroclaw-fabryczna.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-wroclawia-krzykow-we-wroclawiu",
@@ -1214,7 +1220,7 @@ window.SADY = [
 "VI": "vicywilny@wroclaw-krzyki.sr.gov.pl",
 "VII": "viikarny@wroclaw-krzyki.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wroclaw-krzyki.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-dla-wroclawia-srodmiescia-we-wroclawiu",
@@ -1230,7 +1236,7 @@ window.SADY = [
 "VIII": "viiicywilny@wroclaw-srodmiescie.sr.gov.pl",
 "IX": "ixcywilny@wroclaw-srodmiescie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wroclaw-srodmiescie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-gdansk-polnoc-w-gdansku",
@@ -1241,21 +1247,21 @@ window.SADY = [
 "III": "w3kw@gdansk-polnoc.sr.gov.pl",
 "IX": "w9rz@gdansk-polnoc.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gdansk-polnoc.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-gdansk-poludnie-w-gdansku",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy Gdańsk-Południe w Gdańsku",
 "boi": "boi@gdansk-poludnie.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gdansk-poludnie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-katowice-wschod-w-katowicach",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy Katowice-Wschód w Katowicach",
 "boi": "poi@katowice-wschod.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://katowice-wschod.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-katowice-zachod-w-katowicach",
@@ -1274,7 +1280,14 @@ window.SADY = [
 "VIII": "boi.karny@katowice-zachod.sr.gov.pl",
 "X": "boi.karny@katowice-zachod.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu",
+"reguly": [
+{
+"wydzial": "karn",
+"sygn": "^(K|W)",
+"boi": "boi.karny@katowice-zachod.sr.gov.pl"
+}
+]
 },
 {
 "id": "sad-rejonowy-lublin-wschod-w-lublinie-z-siedziba-w-swidniku",
@@ -1289,7 +1302,7 @@ window.SADY = [
 "VI": "w6@lublin-wschod.sr.gov.pl",
 "VII": "w7@lublin-wschod.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lublin-wschod.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-lublin-zachod-w-lublinie",
@@ -1318,7 +1331,11 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy Poznań-Grunwald i Jeżyce w Poznaniu",
 "boi": "boi@poznan-grunwald.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://poznan-grunwald.sr.gov.pl",
+"boiInne": [
+"boi.waw@poznan-grunwald.sr.gov.pl"
+],
+"uwagi": "Sąd podaje osobny adres BOI dla drugiej lokalizacji."
 },
 {
 "id": "sad-rejonowy-poznan-nowe-miasto-i-wilda-w-poznaniu",
@@ -1336,7 +1353,7 @@ window.SADY = [
 "VIII": "wydzial8@poznan-nowemiasto.sr.gov.pl",
 "IX": "wydzial9@poznan-nowemiasto.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://poznan-nowemiasto.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-poznan-stare-miasto-w-poznaniu",
@@ -1354,7 +1371,7 @@ window.SADY = [
 "XI": "wydzial11@poznan-staremiasto.sr.gov.pl",
 "XII": "wydzial12@poznan-staremiasto.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://poznan-staremiasto.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-szczecin-centrum-w-szczecinie",
@@ -1375,7 +1392,7 @@ window.SADY = [
 "XIII": "wydz13krs@szczecin-centrum.sr.gov.pl",
 "XIV": "wydz14rz@szczecin-centrum.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://szczecin-centrum.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-szczecin-prawobrzeze-i-zachod-w-szczecinie",
@@ -1391,7 +1408,7 @@ window.SADY = [
 "VIII": "wydz8rodzinny@szczecin-pz.sr.gov.pl",
 "IX": "wydz9egzekucyjny@szczecin-pz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://szczecin-pz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-aleksandrowie-kujawskim",
@@ -1424,7 +1441,7 @@ window.SADY = [
 "IV": "pracy@bartoszyce.sr.gov.pl",
 "V": "wkw@bartoszyce.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bartoszyce.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bedzinie",
@@ -1439,7 +1456,7 @@ window.SADY = [
 "VII": "wydzial.7karny@bedzin.sr.gov.pl",
 "VIII": "wykonywanie.orzeczen@bedzin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bedzin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-belchatowie",
@@ -1453,7 +1470,7 @@ window.SADY = [
 "IV": "ivpracy@belchatow.sr.gov.pl",
 "V": "vksiagwiecz@belchatow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://belchatow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bialej-podlaskiej",
@@ -1468,7 +1485,7 @@ window.SADY = [
 "VI": "nkw@bialapodlaska.sr.gov.pl",
 "VIII": "wwo@bialapodlaska.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bialapodlaska.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bialogardzie",
@@ -1491,14 +1508,14 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Białymstoku",
 "boi": "boi@bialystok.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bialystok.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bielsku-podlaskim",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Bielsku Podlaskim",
 "boi": "boi@bielsk-podlaski.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bielsk-podlaski.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bielsku-bialej",
@@ -1542,7 +1559,7 @@ window.SADY = [
 "III": "rodzinny@biskupiec.sr.gov.pl",
 "V": "ksiegi.wieczyste@biskupiec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://biskupiec.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bochni",
@@ -1556,7 +1573,7 @@ window.SADY = [
 "IV": "sad_pracy@bochnia.sr.gov.pl",
 "V": "kw@bochnia.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bochnia.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-boleslawcu",
@@ -1570,14 +1587,14 @@ window.SADY = [
 "IV": "wydz.pracy@boleslawiec.sr.gov.pl",
 "V": "wkw@boleslawiec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://boleslawiec.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-braniewie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Braniewie",
 "boi": "boi@braniewo.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://braniewo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-brodnicy",
@@ -1590,14 +1607,14 @@ window.SADY = [
 "III": "rodzinny@brodnica.sr.gov.pl",
 "V": "kw@brodnica.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://brodnica.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-brzegu",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Brzegu",
 "boi": "boi@brzeg.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://brzeg.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-brzesku",
@@ -1610,7 +1627,7 @@ window.SADY = [
 "III": "rodzinny@brzesko.sr.gov.pl",
 "IV": "kw@brzesko.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://brzesko.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-brzezinach",
@@ -1622,7 +1639,7 @@ window.SADY = [
 "III": "iii.rodzinny@brzeziny.sr.gov.pl",
 "IV": "iv.kw@brzeziny.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://brzeziny.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-brzozowie",
@@ -1635,14 +1652,14 @@ window.SADY = [
 "III": "rodzinny@brzozow.sr.gov.pl",
 "IV": "kw@brzozow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://brzozow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-busku-zdroju",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Busku-Zdroju",
 "boi": "boi@busko.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://busko.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bydgoszczy",
@@ -1665,7 +1682,7 @@ window.SADY = [
 "XIV": "xivcywilny@bydgoszcz.sr.gov.pl",
 "XV": "xvupadlosciowy@bydgoszcz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bydgoszcz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bytomiu",
@@ -1681,7 +1698,7 @@ window.SADY = [
 "VI": "gospodarczy@bytom.sr.gov.pl",
 "VII": "wykonawczy@bytom.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bytom.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-bytowie",
@@ -1710,7 +1727,9 @@ window.SADY = [
 "V": "wykonawczy@chelm.sr.gov.pl",
 "VII": "grodzki@chelm.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://chelm.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI. Strona podaje: sekretariat@chelm.sr.gov.pl."
 },
 {
 "id": "sad-rejonowy-w-chelmnie",
@@ -1746,7 +1765,7 @@ window.SADY = [
 "wydzialyEmail": {
 "V": "ksiegi.wieczyste@chojnice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://chojnice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-chorzowie",
@@ -1762,7 +1781,7 @@ window.SADY = [
 "VI": "kw6@chorzow.sr.gov.pl",
 "VIII": "cywilny8@chorzow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://chorzow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-choszcznie",
@@ -1775,7 +1794,9 @@ window.SADY = [
 "III": "wydzial.rodzinny@choszczno.sr.gov.pl",
 "V": "wydzial.ksiag@choszczno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://choszczno.sr.gov.pl",
+"zastepczy": "sekretariat@choszczno.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres sekretariatu sądu."
 },
 {
 "id": "sad-rejonowy-w-chrzanowie",
@@ -1788,7 +1809,7 @@ window.SADY = [
 "III": "rodzinny@chrzanow.sr.gov.pl",
 "IV": "pracy@chrzanow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://chrzanow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-ciechanowie",
@@ -1803,7 +1824,9 @@ window.SADY = [
 "VI": "ksiegi@ciechanow.sr.gov.pl",
 "VIII": "wykonawczy@ciechanow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://ciechanow.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-cieszynie",
@@ -1817,14 +1840,14 @@ window.SADY = [
 "IV": "wydzial.pracy@cieszyn.sr.gov.pl",
 "V": "ksiegi.wieczyste@cieszyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://cieszyn.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-czeladzi",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Czeladzi",
 "boi": "boi@czeladz.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://czeladz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-czestochowie",
@@ -1878,7 +1901,7 @@ window.SADY = [
 "VI": "w6kw@dabrowag.sr.gov.pl",
 "VIII": "w8wo@dabrowag.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://dabrowag.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-dabrowie-tarnowskiej",
@@ -1891,7 +1914,7 @@ window.SADY = [
 "III": "rodzinny@dabrowatar.sr.gov.pl",
 "IV": "ksiegi@dabrowatar.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://dabrowatar.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-debicy",
@@ -1903,7 +1926,7 @@ window.SADY = [
 "III": "rodzinny@debica.sr.gov.pl",
 "IV": "pracy@debica.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://debica.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-drawsku-pomorskim",
@@ -1915,7 +1938,7 @@ window.SADY = [
 "III": "rodzinny@drawsko-pom.sr.gov.pl",
 "V": "ksiegiwieczyste@drawsko-pom.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://drawsko-pom.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-dzialdowie",
@@ -1927,13 +1950,13 @@ window.SADY = [
 "II": "wydzial.karny@dzialdowo.sr.gov.pl",
 "IV": "wydzial.nkw@dzialdowo.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://dzialdowo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-dzierzoniowie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Dzierżoniowie",
-"boi": "",
+"boi": "informacja@dzierzoniow.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@dzierzoniow.sr.gov.pl",
 "II": "karny@dzierzoniow.sr.gov.pl",
@@ -1941,7 +1964,7 @@ window.SADY = [
 "V": "gospodarczy@dzierzoniow.sr.gov.pl",
 "VI": "ksiegi@dzierzoniow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://dzierzoniow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-elblagu",
@@ -1957,7 +1980,7 @@ window.SADY = [
 "VIII": "wydzial.karny8@elblag.sr.gov.pl",
 "IX": "wydzial.cywilny9@elblag.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://elblag.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-elku",
@@ -1983,16 +2006,13 @@ window.SADY = [
 "III": "rodzinny@garwolin.sr.gov.pl",
 "V": "ksiegi.wieczyste@garwolin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://garwolin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-gdyni",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Gdyni",
 "boi": "boi.sprawycywilne@gdynia.sr.gov.pl",
-"boiInne": [
-"boi.sprawykarne@gdynia.sr.gov.pl"
-],
 "wydzialyEmail": {
 "III": "ksiag.wieczystych@gdynia.sr.gov.pl",
 "I": "cywilny1@gdynia.sr.gov.pl",
@@ -2004,7 +2024,14 @@ window.SADY = [
 "IX": "karny9@gdynia.sr.gov.pl",
 "X": "wykonawczy@gdynia.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gdynia.sr.gov.pl",
+"reguly": [
+{
+"wydzial": "karn",
+"sygn": "^(K|W)",
+"boi": "boi.sprawykarne@gdynia.sr.gov.pl"
+}
+]
 },
 {
 "id": "sad-rejonowy-w-gizycku",
@@ -2047,30 +2074,27 @@ window.SADY = [
 "III": "rodzinny@glogow.sr.gov.pl",
 "V": "wkw@glogow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://glogow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-glubczycach",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Głubczycach",
 "boi": "boi@glubczyce.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://glubczyce.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-gnieznie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Gnieźnie",
 "boi": "boi@gniezno.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gniezno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-goleniowie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Goleniowie",
-"boi": "boi1@goleniow.sr.gov.pl",
-"boiInne": [
-"boi@goleniow.sr.gov.pl"
-],
+"boi": "boi@goleniow.sr.gov.pl",
 "wydzialyEmail": {
 "I": "edyta.urbaniak@goleniow.sr.gov.pl",
 "II": "katarzyna.zaborska-rozanska@goleniow.sr.gov.pl",
@@ -2078,21 +2102,22 @@ window.SADY = [
 "IV": "dorota.wozniak@goleniow.sr.gov.pl",
 "V": "anna.walus@goleniow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://goleniow.sr.gov.pl",
+"boiDlajurysty": "boi1@goleniow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-golubiu-dobrzyniu",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Golubiu-Dobrzyniu",
-"boi": "",
+"boi": "sr@golubdobrzyn.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@golubdobrzyn.sr.gov.pl",
 "II": "karny@golubdobrzyn.sr.gov.pl",
 "III": "rodzinny@golubdobrzyn.sr.gov.pl",
 "IV": "ksiegi@golubdobrzyn.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://golubdobrzyn.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://golubdobrzyn.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-gorlicach",
@@ -2105,7 +2130,7 @@ window.SADY = [
 "III": "wydzialrodzinny@gorlice.sr.gov.pl",
 "V": "ksiegiwieczyste@gorlice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gorlice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-gorzowie-wielkopolskim",
@@ -2123,7 +2148,7 @@ window.SADY = [
 "IX": "9wykonania@gorzow-wlkp.sr.gov.pl",
 "X": "10cywilny@gorzow-wlkp.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gorzow-wlkp.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-gostyninie",
@@ -2150,7 +2175,7 @@ window.SADY = [
 "III": "rodzinny@gostyn.sr.gov.pl",
 "IV": "ksiegiwieczyste@gostyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gostyn.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-grajewie",
@@ -2177,7 +2202,7 @@ window.SADY = [
 "III": "wydzial.rodzinny@grodzisk.sr.gov.pl",
 "IV": "ksiegi.wieczyste@grodzisk.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://grodzisk.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-grodzisku-wielkopolskim",
@@ -2204,7 +2229,7 @@ window.SADY = [
 "III": "rodzinny@grojec.sr.gov.pl",
 "V": "kw@grojec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://grojec.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-grudziadzu",
@@ -2219,7 +2244,7 @@ window.SADY = [
 "V": "kw@grudziadz.sr.gov.pl",
 "VII": "wykonawczy@grudziadz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://grudziadz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-gryficach",
@@ -2232,7 +2257,7 @@ window.SADY = [
 "III": "kamila.balicka@gryfice.sr.gov.pl",
 "V": "elzbieta.pastuszka@gryfice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gryfice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-gryfinie",
@@ -2243,7 +2268,7 @@ window.SADY = [
 "II": "karny@gryfino.sr.gov.pl",
 "III": "rodzinny@gryfino.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://gryfino.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-hrubieszowie",
@@ -2264,7 +2289,7 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Iławie",
 "boi": "boi@ilawa.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ilawa.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-inowroclawiu",
@@ -2277,7 +2302,7 @@ window.SADY = [
 "III": "rodzinny@inowroclaw.sr.gov.pl",
 "IV": "pracy@inowroclaw.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://bip.inowroclaw.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-janowie-lubelskim",
@@ -2290,7 +2315,8 @@ window.SADY = [
 "III": "rodzinny@janowlubelski.sr.gov.pl",
 "IV": "wkw@janowlubelski.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://janowlubelski.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
 "id": "sad-rejonowy-w-jarocinie",
@@ -2302,7 +2328,8 @@ window.SADY = [
 "II": "karny@jarocin.sr.gov.pl",
 "V": "ksiegi@jarocin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://jarocin.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
 "id": "sad-rejonowy-w-jaroslawiu",
@@ -2316,20 +2343,20 @@ window.SADY = [
 "IV": "pracy@jaroslaw.sr.gov.pl",
 "V": "ksiegi@jaroslaw.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://jaroslaw.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-jasle",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Jaśle",
-"boi": "",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"boi": "boi@jaslo.sr.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://jaslo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-jastrzebiu-zdroju",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Jastrzębiu-Zdroju",
-"boi": "",
+"boi": "jastrzebie@jastrzebie.sr.gov.pl",
 "wydzialyEmail": {
 "I": "w1cywilny@jastrzebie.sr.gov.pl",
 "II": "w2karny@jastrzebie.sr.gov.pl",
@@ -2337,7 +2364,8 @@ window.SADY = [
 "IV": "w4pracy@jastrzebie.sr.gov.pl",
 "V": "w5kw@jastrzebie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://jastrzebie.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-jaworze",
@@ -2350,7 +2378,8 @@ window.SADY = [
 "III": "wydzial.rodzinny@jawor.sr.gov.pl",
 "IV": "wkw@jawor.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://jawor.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
 "id": "sad-rejonowy-w-jaworznie",
@@ -2362,7 +2391,7 @@ window.SADY = [
 "II": "karny@jaworzno.sr.gov.pl",
 "III": "rodzinny@jaworzno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://jaworzno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-jedrzejowie",
@@ -2391,7 +2420,7 @@ window.SADY = [
 "V": "srjg.gospodarczy@jelenia-gora.sr.gov.pl",
 "VI": "srjg.ksiegi@jelenia-gora.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://www.jelenia-gora.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kaliszu",
@@ -2406,7 +2435,7 @@ window.SADY = [
 "V": "gospodarczy5@kalisz.sr.gov.pl",
 "VI": "ksiegi6@kalisz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kalisz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kamieniu-pomorskim",
@@ -2420,7 +2449,8 @@ window.SADY = [
 "IV": "wydzial.ksiag@kamien.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://kamien.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres sekretariatu sądu.",
+"zastepczy": "sekretariat@kamien.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kamiennej-gorze",
@@ -2433,7 +2463,9 @@ window.SADY = [
 "III": "rodzinny@kamienna-gora.sr.gov.pl",
 "IV": "ksiegi@kamienna-gora.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://kamienna-gora.sr.gov.pl",
+"zastepczy": "bp@kamienna-gora.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego."
 },
 {
 "id": "sad-rejonowy-w-kartuzach",
@@ -2453,13 +2485,13 @@ window.SADY = [
 "id": "sad-rejonowy-w-kedzierzynie-kozlu",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Kędzierzynie-Koźlu",
-"boi": "",
+"boi": "boi@kozle.sr.gov.pl",
 "wydzialyEmail": {
 "II": "karny@kozle.sr.gov.pl",
 "III": "rodzinny@kozle.sr.gov.pl",
 "V": "kw@kozle.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kozle.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kepnie",
@@ -2473,7 +2505,9 @@ window.SADY = [
 "IV": "sadpracy@kepno.sr.gov.pl",
 "V": "ksiegiwieczyste@kepno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://kepno.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI. Strona podaje: bpodawcze@kepno.sr.gov.pl."
 },
 {
 "id": "sad-rejonowy-w-ketrzynie",
@@ -2486,7 +2520,7 @@ window.SADY = [
 "III": "rodzinny@ketrzyn.sr.gov.pl",
 "IV": "pracy@ketrzyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ketrzyn.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kielcach",
@@ -2505,7 +2539,7 @@ window.SADY = [
 "X": "krs10@kielce.sr.gov.pl",
 "XIII": "wykonawczy13@kielce.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kielce.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-klodzku",
@@ -2519,14 +2553,14 @@ window.SADY = [
 "III": "rodzinny@klodzko.sr.gov.pl",
 "IV": "praca@klodzko.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://klodzko.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kluczborku",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Kluczborku",
 "boi": "boi@kluczbork.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kluczbork.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kolbuszowej",
@@ -2555,7 +2589,8 @@ window.SADY = [
 "V": "kw@kolo.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://kolo.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego.",
+"zastepczy": "bp@kolo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kolobrzegu",
@@ -2569,7 +2604,7 @@ window.SADY = [
 "IV": "w.pracy@kolobrzeg.sr.gov.pl",
 "V": "ksiegi.wieczyste@kolobrzeg.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kolobrzeg.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-koninie",
@@ -2584,7 +2619,7 @@ window.SADY = [
 "V": "gospodarczy@konin.sr.gov.pl",
 "VI": "kw@konin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://konin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-konskich",
@@ -2597,7 +2632,7 @@ window.SADY = [
 "III": "rodzinny@konskie.sr.gov.pl",
 "IV": "ksiegi@konskie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://konskie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-koscianie",
@@ -2631,7 +2666,7 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Koszalinie",
 "boi": "informacja@koszalin.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://koszalin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kozienicach",
@@ -2657,17 +2692,18 @@ window.SADY = [
 "III": "rodzinny@krasnik.sr.gov.pl",
 "V": "ksiegi@krasnik.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krasnik.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-krasnymstawie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Krasnymstawie",
-"boi": "biuro@krasnystaw.sr.gov.pl",
+"boi": "boi@krasnystaw.sr.gov.pl",
 "wydzialyEmail": {
 "IV": "kw@krasnystaw.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krasnystaw.sr.gov.pl",
+"boiDlajurysty": "biuro@krasnystaw.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-krosnie",
@@ -2682,7 +2718,7 @@ window.SADY = [
 "V": "wgosp@krosno.sr.gov.pl",
 "VI": "nkw@krosno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://krosno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-krosnie-odrzanskim",
@@ -2710,7 +2746,8 @@ window.SADY = [
 "II": "karny@krotoszyn.sr.gov.pl",
 "III": "rodzinny@krotoszyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://krotoszyn.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
 "id": "sad-rejonowy-w-kutnie",
@@ -2724,7 +2761,7 @@ window.SADY = [
 "IV": "pracy@kutno.sr.gov.pl",
 "V": "wkw@kutno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kutno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-kwidzynie",
@@ -2735,7 +2772,7 @@ window.SADY = [
 "II": "w.karny@kwidzyn.sr.gov.pl",
 "V": "kwkwidzyn@kwidzyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://kwidzyn.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lancucie",
@@ -2748,7 +2785,7 @@ window.SADY = [
 "III": "rodzinny@lancut.sr.gov.pl",
 "V": "ksiegi@lancut.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lancut.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lasku",
@@ -2776,20 +2813,21 @@ window.SADY = [
 "III": "w.rodzinny@lebork.sr.gov.pl",
 "V": "w.kw@lebork.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lebork.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-leczycy",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Łęczycy",
-"boi": "boi.leczyca@leczyca.sr.gov.pl",
+"boi": "boi@leczyca.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@leczyca.sr.gov.pl",
 "II": "karny@leczyca.sr.gov.pl",
 "III": "rodzinny@leczyca.sr.gov.pl",
 "IV": "ksiegi@leczyca.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://leczyca.sr.gov.pl",
+"boiDlajurysty": "boi.leczyca@leczyca.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-legionowie",
@@ -2801,7 +2839,7 @@ window.SADY = [
 "II": "karny@legionowo.sr.gov.pl",
 "III": "rodzinny@legionowo.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://legionowo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-legnicy",
@@ -2814,7 +2852,7 @@ window.SADY = [
 "IV": "wydzial.pracy@legnica.sr.gov.pl",
 "VI": "wydzial.kw@legnica.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://legnica.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lesku",
@@ -2827,7 +2865,7 @@ window.SADY = [
 "III": "rodzinny@lesko.sr.gov.pl",
 "IV": "ksiegi.lesko@lesko.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lesko.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lesznie",
@@ -2841,7 +2879,7 @@ window.SADY = [
 "V": "gospodarczy@leszno.sr.gov.pl",
 "VI": "ksiegi@leszno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://leszno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lezajsku",
@@ -2855,7 +2893,8 @@ window.SADY = [
 "IV": "ksiegi@lezajsk.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://lezajsk.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres sekretariatu sądu.",
+"zastepczy": "sekretariat@lezajsk.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lidzbarku-warminskim",
@@ -2869,7 +2908,8 @@ window.SADY = [
 "IV": "ksiegi@lidzbarkwarminski.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://lidzbarkwarminski.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego.",
+"zastepczy": "podawcze@lidzbarkwarminski.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-limanowej",
@@ -2883,35 +2923,35 @@ window.SADY = [
 "V": "nkw@limanowa.sr.gov.pl",
 "VI": "nkwmszana@limanowa.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://limanowa.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lipnie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Lipnie",
-"boi": "",
+"boi": "srlipno@lipno.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@lipno.sr.gov.pl",
 "II": "karny@lipno.sr.gov.pl",
 "III": "karny@lipno.sr.gov.pl",
 "V": "nkw@lipno.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://lipno.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lipno.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-lipsku",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Lipsku",
-"boi": "",
+"boi": "sr@lipsko.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@lipsko.sr.gov.pl",
 "II": "karny@lipsko.sr.gov.pl",
 "III": "rodzinny@lipsko.sr.gov.pl",
 "IV": "wkw@lipsko.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://lipsko.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lipsko.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-lobzie",
@@ -2940,7 +2980,9 @@ window.SADY = [
 "V": "wgospodarczy@lomza.sr.gov.pl",
 "VI": "wksiag@lomza.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://lomza.so.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-lowiczu",
@@ -2953,21 +2995,21 @@ window.SADY = [
 "III": "rodzinny@lowicz.sr.gov.pl",
 "V": "ksiegi@lowicz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lowicz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lubaczowie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Lubaczowie",
-"boi": "",
+"boi": "sad@lubaczow.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@lubaczow.sr.gov.pl",
 "II": "karny@lubaczow.sr.gov.pl",
 "III": "rodzinny@lubaczow.sr.gov.pl",
 "IV": "ksiegi@lubaczow.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://lubaczow.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lubaczow.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-lubaniu",
@@ -2981,7 +3023,9 @@ window.SADY = [
 "IV": "w.pracy@luban.sr.gov.pl",
 "V": "wkw@luban.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://luban.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI. Strona podaje: biuropodawcze@luban.sr.gov.pl."
 },
 {
 "id": "sad-rejonowy-w-lubartowie",
@@ -2994,7 +3038,7 @@ window.SADY = [
 "II": "w2.karny@lubartow.sr.gov.pl",
 "III": "w3.rodzinny@lubartow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lubartow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lubinie",
@@ -3008,7 +3052,7 @@ window.SADY = [
 "IV": "wydzial.pracy@lubin.sr.gov.pl",
 "V": "wydzial.kw@lubin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lubin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lublincu",
@@ -3021,7 +3065,7 @@ window.SADY = [
 "III": "rodzinny@lubliniec.sr.gov.pl",
 "V": "ksiegi@lubliniec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lubliniec.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lukowie",
@@ -3047,7 +3091,9 @@ window.SADY = [
 "I": "cywilny@lwowekslaski.sr.gov.pl",
 "II": "karny@lwowekslaski.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://lwowekslaski.sr.gov.pl",
+"zastepczy": "biuro.podawcze@lwowekslaski.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego."
 },
 {
 "id": "sad-rejonowy-w-malborku",
@@ -3089,7 +3135,7 @@ window.SADY = [
 "II": "karny@miechow.sr.gov.pl",
 "IV": "wkwmiechow@miechow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://miechow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-miedzyrzeczu",
@@ -3139,7 +3185,9 @@ window.SADY = [
 "III": "iiirodzinny@milicz.sr.gov.pl",
 "IV": "ksiegi.wieczyste@milicz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://milicz.sr.gov.pl",
+"zastepczy": "biuro.podawcze@milicz.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego."
 },
 {
 "id": "sad-rejonowy-w-minsku-mazowieckim",
@@ -3152,7 +3200,9 @@ window.SADY = [
 "III": "rodzinny@minsk-mazowiecki.sr.gov.pl",
 "V": "ksiegi.wieczyste@minsk-mazowiecki.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://minsk-mazowiecki.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI. Strona podaje: sekretariat@minsk-mazowiecki.sr.gov.pl."
 },
 {
 "id": "sad-rejonowy-w-mlawie",
@@ -3165,7 +3215,7 @@ window.SADY = [
 "III": "rodzinny@mlawa.sr.gov.pl",
 "IV": "ksiegi@mlawa.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://mlawa.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-mogilnie",
@@ -3192,7 +3242,7 @@ window.SADY = [
 "II": "karny@mragowo.sr.gov.pl",
 "III": "rodzinny@mragowo.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://mragowo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-myslenicach",
@@ -3204,7 +3254,7 @@ window.SADY = [
 "II": "kier.sek.2.karnego@myslenice.sr.gov.pl",
 "III": "kier.sek.3.rodz.i.niel@myslenice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://myslenice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-mysliborzu",
@@ -3217,13 +3267,13 @@ window.SADY = [
 "III": "sr.mysliborz@mysliborz.sr.gov.pl",
 "V": "sr.mysliborz@mysliborz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://mysliborz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-myslowicach",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Mysłowicach",
-"boi": "",
+"boi": "poi@myslowice.sr.gov.pl",
 "wydzialyEmail": {
 "I": "1cywilny@myslowice.sr.gov.pl",
 "II": "2karny@myslowice.sr.gov.pl",
@@ -3231,7 +3281,7 @@ window.SADY = [
 "V": "ksiegi.wieczyste@myslowice.sr.gov.pl",
 "VI": "6wykonawczy@myslowice.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://myslowice.sr.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://myslowice.sr.gov.pl",
 "uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
@@ -3245,7 +3295,7 @@ window.SADY = [
 "III": "w.rodzinny@myszkow.sr.gov.pl",
 "V": "w.ksiag.wieczystych@myszkow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://myszkow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-nakle-nad-notecia",
@@ -3306,7 +3356,7 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Nowym Dworze Mazowieckim",
 "boi": "boi@nowydwormaz.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://nowydwormaz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-nowym-miescie-lubawskim",
@@ -3317,7 +3367,7 @@ window.SADY = [
 "I": "wydzial.cywilny@nowemiastolubawskie.sr.gov.pl",
 "II": "wydzial.karny@nowemiastolubawskie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://nowemiastolubawskie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-nowym-saczu",
@@ -3332,7 +3382,7 @@ window.SADY = [
 "V": "wydzialgospodarczy@nowysacz.sr.gov.pl",
 "VI": "wydzialksiagwieczystych@nowysacz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://nowysacz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-nowym-targu",
@@ -3345,7 +3395,7 @@ window.SADY = [
 "IV": "wydzialpracy@nowytarg.sr.gov.pl",
 "V": "wydzialksiagwieczystych@nowytarg.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://nowytarg.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-nowym-tomyslu",
@@ -3366,7 +3416,7 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Nysie",
 "boi": "boi@nysa.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://nysa.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-obornikach",
@@ -3392,7 +3442,7 @@ window.SADY = [
 "II": "iikarny@olawa.sr.gov.pl",
 "III": "iiirodzinny@olawa.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://olawa.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-olecku",
@@ -3405,7 +3455,7 @@ window.SADY = [
 "III": "rodzinny@olecko.sr.gov.pl",
 "IV": "ksiegi@olecko.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://olecko.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-olesnicy",
@@ -3418,14 +3468,15 @@ window.SADY = [
 "III": "iiirodzinny@olesnica.sr.gov.pl",
 "V": "vksiegi.wieczyste@olesnica.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://olesnica.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
 "id": "sad-rejonowy-w-olesnie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Oleśnie",
-"boi": "",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"boi": "boi@olesno.sr.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://olesno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-olkuszu",
@@ -3438,7 +3489,7 @@ window.SADY = [
 "III": "rodzinny@olkusz.sr.gov.pl",
 "V": "ksiegi@olkusz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://olkusz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-olsztynie",
@@ -3455,14 +3506,14 @@ window.SADY = [
 "VIII": "viiikrs@olsztyn.sr.gov.pl",
 "X": "xcywilny@olsztyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://olsztyn.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-opatowie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Opatowie",
 "boi": "boi@opatow.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://opatow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-opocznie",
@@ -3475,7 +3526,7 @@ window.SADY = [
 "III": "rodzinny@opoczno.sr.gov.pl",
 "V": "ksiegi@opoczno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://opoczno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-opolu",
@@ -3486,7 +3537,7 @@ window.SADY = [
 "VI": "kw@opole.sr.gov.pl",
 "VIII": "krs@opole.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://opole.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-opolu-lubelskim",
@@ -3511,7 +3562,7 @@ window.SADY = [
 "IV": "w.pracy@ostroda.sr.gov.pl",
 "V": "w.ksiag_wieczystych@ostroda.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ostroda.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-ostrolece",
@@ -3525,7 +3576,7 @@ window.SADY = [
 "V": "w.gospodarczy@ostroleka.sr.gov.pl",
 "VI": "w.ksiagwieczystych@ostroleka.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ostroleka.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-ostrowcu-swietokrzyskim",
@@ -3551,7 +3602,7 @@ window.SADY = [
 "III": "rodzinny@ostrowmaz.sr.gov.pl",
 "V": "wieczyste@ostrowmaz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ostrowmaz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-ostrowie-wielkopolskim",
@@ -3565,7 +3616,7 @@ window.SADY = [
 "II": "karny@ostrow.sr.gov.pl",
 "III": "rodzinny@ostrow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ostrow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-ostrzeszowie",
@@ -3579,7 +3630,8 @@ window.SADY = [
 "IV": "renata.lesnierowska@ostrzeszow.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://ostrzeszow.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego.",
+"zastepczy": "bpodawcze@ostrzeszow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-oswiecimiu",
@@ -3593,7 +3645,7 @@ window.SADY = [
 "II": "karny@oswiecim.sr.gov.pl",
 "III": "rodzinny@oswiecim.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://oswiecim.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-otwocku",
@@ -3606,7 +3658,7 @@ window.SADY = [
 "III": "rodzinny@otwock.sr.gov.pl",
 "IV": "ksiegiwieczyste@otwock.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://otwock.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-pabianicach",
@@ -3632,13 +3684,13 @@ window.SADY = [
 "III": "rodzinny@piaseczno.sr.gov.pl",
 "IV": "ksiegiwieczyste@piaseczno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://piaseczno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-pile",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Pile",
-"boi": "",
+"boi": "info@pila.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@pila.sr.gov.pl",
 "II": "karny@pila.sr.gov.pl",
@@ -3647,8 +3699,8 @@ window.SADY = [
 "V": "gospodarczy@pila.sr.gov.pl",
 "VI": "ksiegiwieczyste@pila.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://pila.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://pila.sr.gov.pl",
+"uwagi": "Ogólny adres informacyjny sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-pinczowie",
@@ -3677,7 +3729,7 @@ window.SADY = [
 "V": "vgospodarczy@piotrkow-tryb.sr.gov.pl",
 "VI": "vikw@piotrkow-tryb.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://www.piotrkow-tryb.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-piszu",
@@ -3720,7 +3772,7 @@ window.SADY = [
 "VI": "hipoteka@plock.sr.gov.pl",
 "VII": "karny7@plock.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://plock.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-plonsku",
@@ -3733,14 +3785,14 @@ window.SADY = [
 "III": "rodzinny@plonsk.sr.gov.pl",
 "IV": "ksiegi@plonsk.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://plonsk.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-prudniku",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Prudniku",
 "boi": "boi@prudnik.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://prudnik.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-pruszkowie",
@@ -3753,7 +3805,7 @@ window.SADY = [
 "III": "kierownik.rodzinny@pruszkow.sr.gov.pl",
 "VI": "kierownik.ksiegi@pruszkow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://pruszkow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-przasnyszu",
@@ -3766,7 +3818,7 @@ window.SADY = [
 "III": "rodzinny@przasnysz.sr.gov.pl",
 "IV": "ksiegi@przasnysz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://przasnysz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-przemyslu",
@@ -3781,7 +3833,7 @@ window.SADY = [
 "V": "gospodarczy@przemysl.sr.gov.pl",
 "VI": "ksiegi@przemysl.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://przemysl.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-przeworsku",
@@ -3822,7 +3874,7 @@ window.SADY = [
 "V": "ksiegi.wieczyste@pszczyna.sr.gov.pl",
 "VI": "wykonawczy@pszczyna.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://pszczyna.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-pulawach",
@@ -3836,7 +3888,7 @@ window.SADY = [
 "IV": "pracy@pulawy.sr.gov.pl",
 "V": "kw@pulawy.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://pulawy.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-pultusku",
@@ -3864,7 +3916,7 @@ window.SADY = [
 "III": "rodzinny@raciborz.sr.gov.pl",
 "V": "ksiegi.wieczyste@raciborz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://raciborz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-radomiu",
@@ -3907,7 +3959,7 @@ window.SADY = [
 "III": "rodzinny@radziejow.sr.gov.pl",
 "IV": "kw@radziejow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://radziejow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-radzyniu-podlaskim",
@@ -3920,7 +3972,7 @@ window.SADY = [
 "III": "rodzinny@radzyn.sr.gov.pl",
 "IV": "kw@radzyn.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://radzyn.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-rawiczu",
@@ -3976,7 +4028,7 @@ window.SADY = [
 "III": "rodzinny3@ruda-slaska.sr.gov.pl",
 "V": "kw5@ruda-slaska.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://ruda-slaska.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-rybniku",
@@ -4012,15 +4064,15 @@ window.SADY = [
 "id": "sad-rejonowy-w-rypinie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Rypinie",
-"boi": "",
+"boi": "srrypin@rypin.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@rypin.sr.gov.pl",
 "II": "karny@rypin.sr.gov.pl",
 "III": "rodzinny@rypin.sr.gov.pl",
 "IV": "ksiegiwieczyste@rypin.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://rypin.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://rypin.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-rzeszowie",
@@ -4040,7 +4092,7 @@ window.SADY = [
 "XI": "11wc@rzeszow.sr.gov.pl",
 "XII": "12krs@rzeszow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://rzeszow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sandomierzu",
@@ -4061,8 +4113,8 @@ window.SADY = [
 "id": "sad-rejonowy-w-sanoku",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Sanoku",
-"boi": "",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"boi": "boi@sanok.sr.gov.pl",
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sanok.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-siedlcach",
@@ -4078,7 +4130,7 @@ window.SADY = [
 "IV": "wydzial.pracy@siedlce.sr.gov.pl",
 "V": "wydzial.gospodarczy@siedlce.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://siedlce.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-siemianowicach-slaskich",
@@ -4091,7 +4143,7 @@ window.SADY = [
 "III": "rodzinny@siemianowice.sr.gov.pl",
 "IV": "ksiegiwieczyste@siemianowice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://siemianowice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sieradzu",
@@ -4104,7 +4156,7 @@ window.SADY = [
 "IV": "pracy@sieradz.sr.gov.pl",
 "VI": "ksiegi.wieczyste@sieradz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sieradz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sierpcu",
@@ -4226,33 +4278,35 @@ window.SADY = [
 "V": "ksiegi.wieczyste@sochaczew.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://sochaczew.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego.",
+"zastepczy": "biuro.podawcze@sochaczew.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sokolce",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Sokółce",
-"boi": "",
+"boi": "boi@sokolka.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@sokolka.sr.gov.pl",
 "II": "karny@sokolka.sr.gov.pl",
 "III": "rodzinny@sokolka.sr.gov.pl",
 "IV": "ksiegi@sokolka.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sokolka.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sokolowie-podlaskim",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Sokołowie Podlaskim",
-"boi": "",
+"boi": "poczta@sokolow-podlaski.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@sokolow-podlaski.sr.gov.pl",
 "II": "karny@sokolow-podlaski.sr.gov.pl",
 "III": "rodzinny@sokolow-podlaski.sr.gov.pl",
 "IV": "ksiegi.wieczyste@sokolow-podlaski.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sokolow-podlaski.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-sopocie",
@@ -4265,7 +4319,7 @@ window.SADY = [
 "III": "rodzinny@sopot.sr.gov.pl",
 "IV": "wieczyste@sopot.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sopot.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sosnowcu",
@@ -4282,7 +4336,7 @@ window.SADY = [
 "IX": "wydzial9karny@sosnowiec.sr.gov.pl",
 "X": "wydzial10wykonywania.orzeczen@sosnowiec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sosnowiec.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sremie",
@@ -4308,7 +4362,7 @@ window.SADY = [
 "III": "iiirodzinny@srodaslaska.sr.gov.pl",
 "IV": "ivksiegi.wieczyste@srodaslaska.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://srodaslaska.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-srodzie-wielkopolskiej",
@@ -4321,7 +4375,7 @@ window.SADY = [
 "III": "rodzinny@srodawlkp.sr.gov.pl",
 "V": "ksiegi.wieczyste@srodawlkp.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://srodawlkp.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-stalowej-woli",
@@ -4342,7 +4396,7 @@ window.SADY = [
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Starachowicach",
 "boi": "boi@starachowice.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://starachowice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-stargardzie",
@@ -4356,7 +4410,7 @@ window.SADY = [
 "IV": "sad.pracy@stargard.sr.gov.pl",
 "V": "sekretariat.kwstargard@stargard.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://stargard.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-starogardzie-gdanskim",
@@ -4369,7 +4423,7 @@ window.SADY = [
 "III": "wydzial3rodzinny@starogard-gd.sr.gov.pl",
 "V": "wkw@starogard-gd.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://starogard-gd.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-staszowie",
@@ -4382,7 +4436,7 @@ window.SADY = [
 "III": "rodzinny@staszow.sr.gov.pl",
 "IV": "ksiegiwieczyste@staszow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://staszow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-strzelcach-krajenskich",
@@ -4395,7 +4449,7 @@ window.SADY = [
 "III": "rodzinny@strzelce-kraj.sr.gov.pl",
 "IV": "wkw@strzelce-kraj.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://strzelce-kraj.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-strzelcach-opolskich",
@@ -4407,7 +4461,7 @@ window.SADY = [
 "II": "karny@strzelce.sr.gov.pl",
 "III": "rodzinny@strzelce.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://strzelce.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-strzelinie",
@@ -4420,7 +4474,9 @@ window.SADY = [
 "III": "iiirodzinny@strzelin.sr.gov.pl",
 "IV": "ivksiegi.wieczyste@strzelin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://strzelin.sr.gov.pl",
+"zastepczy": "biuro.podawcze@strzelin.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego."
 },
 {
 "id": "sad-rejonowy-w-strzyzowie",
@@ -4447,7 +4503,7 @@ window.SADY = [
 "II": "kier.sek.2.karnego@suchab.sr.gov.pl",
 "IV": "kier.sek.4.kw@suchab.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://suchab.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-sulecinie",
@@ -4459,14 +4515,14 @@ window.SADY = [
 "II": "karny@sulecin.sr.gov.pl",
 "III": "rodzinny@sulecin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://sulecin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-suwalkach",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Suwałkach",
 "boi": "boi@suwalki.sr.gov.pl",
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://suwalki.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-swidnicy",
@@ -4479,7 +4535,7 @@ window.SADY = [
 "IV": "ivpracy@swidnica.sr.gov.pl",
 "VI": "vikarny@swidnica.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://swidnica.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-swiebodzinie",
@@ -4492,7 +4548,7 @@ window.SADY = [
 "III": "wydzial3@swiebodzin.sr.gov.pl",
 "IV": "wydzial4@swiebodzin.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://swiebodzin.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-swieciu",
@@ -4505,7 +4561,7 @@ window.SADY = [
 "III": "m.pukownik@swiecie.sr.gov.pl",
 "V": "wieczyste@swiecie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://swiecie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-swinoujsciu",
@@ -4517,7 +4573,7 @@ window.SADY = [
 "III": "rodzinny@swinoujscie.sr.gov.pl",
 "V": "ksiegi.wieczyste@swinoujscie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://swinoujscie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-szamotulach",
@@ -4530,7 +4586,7 @@ window.SADY = [
 "III": "wydzial3@szamotuly.sr.gov.pl",
 "V": "wydzial5@szamotuly.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://szamotuly.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-szczecinku",
@@ -4543,7 +4599,7 @@ window.SADY = [
 "III": "wydzial.rodzinny@szczecinek.sr.gov.pl",
 "V": "ksiegi.wieczyste@szczecinek.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://szczecinek.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-szczytnie",
@@ -4556,7 +4612,7 @@ window.SADY = [
 "III": "rodzinny@szczytno.sr.gov.pl",
 "V": "wkw@szczytno.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://szczytno.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-szubinie",
@@ -4598,13 +4654,13 @@ window.SADY = [
 "V": "wgospodarczy@tarnobrzeg.sr.gov.pl",
 "VI": "wkw@tarnobrzeg.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tarnobrzeg.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-tarnowie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Tarnowie",
-"boi": "informacja@tarnow.sr.gov.pl",
+"boi": "informacja@tarnow.so.gov.pl",
 "wydzialyEmail": {
 "I": "sr_wydz1@tarnow.sr.gov.pl",
 "II": "sr_wydz2@tarnow.sr.gov.pl",
@@ -4614,7 +4670,9 @@ window.SADY = [
 "VI": "sr_wydz6@tarnow.sr.gov.pl",
 "XI": "sr_wydz11@tarnow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tarnow.sr.gov.pl",
+"boiDlajurysty": "informacja@tarnow.sr.gov.pl",
+"uwagi": "Strona Sądu Rejonowego w Tarnowie podaje wspólny adres BOI z Sądem Okręgowym w Tarnowie."
 },
 {
 "id": "sad-rejonowy-w-tarnowskich-gorach",
@@ -4629,7 +4687,7 @@ window.SADY = [
 "V": "kw@tgory.sr.gov.pl",
 "VI": "cywilny6@tgory.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tgory.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-tczewie",
@@ -4663,7 +4721,7 @@ window.SADY = [
 "III": "rodzinny@tomaszowlub.sr.gov.pl",
 "IV": "kw@tomaszowlub.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tomaszowlub.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-tomaszowie-mazowieckim",
@@ -4673,7 +4731,7 @@ window.SADY = [
 "wydzialyEmail": {
 "V": "kw@tomaszow-maz.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tomaszow-maz.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-toruniu",
@@ -4692,7 +4750,7 @@ window.SADY = [
 "IX": "wykonawczy9@torun.sr.gov.pl",
 "X": "cywilny10@torun.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://torun.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-trzciance",
@@ -4706,20 +4764,21 @@ window.SADY = [
 "V": "wydzial5@trzcianka.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://trzcianka.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego.",
+"zastepczy": "biuropodawcze@trzcianka.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-trzebnicy",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Trzebnicy",
-"boi": "",
+"boi": "boi@trzebnica.sr.gov.pl",
 "wydzialyEmail": {
 "I": "icywilny@trzebnica.sr.gov.pl",
 "II": "iikarny@trzebnica.sr.gov.pl",
 "III": "iiirodzinny@trzebnica.sr.gov.pl",
 "IV": "ivksiegi.wieczyste@trzebnica.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://trzebnica.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-tucholi",
@@ -4745,7 +4804,8 @@ window.SADY = [
 "III": "rodzinny@turek.sr.gov.pl"
 },
 "zrodlo": "Strona sądu sprawdzona 14.12.2026: https://turek.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego.",
+"zastepczy": "bp@turek.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-tychach",
@@ -4762,21 +4822,21 @@ window.SADY = [
 "VIII": "wykonawczy8@tychy.sr.gov.pl",
 "IX": "cywilny9@tychy.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://tychy.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-wabrzeznie",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Wąbrzeźnie",
-"boi": "",
+"boi": "srw@wabrzezno.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@wabrzezno.sr.gov.pl",
 "II": "karny@wabrzezno.sr.gov.pl",
 "III": "rodzinny@wabrzezno.sr.gov.pl",
 "IV": "ksiegi@wabrzezno.sr.gov.pl"
 },
-"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://wabrzezno.sr.gov.pl",
-"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wabrzezno.sr.gov.pl",
+"uwagi": "Ogólny adres sądu, strona nie podaje osobnego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-wadowicach",
@@ -4789,7 +4849,7 @@ window.SADY = [
 "III": "w3.rodzinny@wadowice.sr.gov.pl",
 "V": "w5.kw@wadowice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wadowice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-wagrowcu",
@@ -4815,7 +4875,7 @@ window.SADY = [
 "IV": "wydzial4r@walbrzych.sr.gov.pl",
 "V": "wydzial5p@walbrzych.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://walbrzych.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-walczu",
@@ -4840,7 +4900,7 @@ window.SADY = [
 "III": "rodzinny@wegrow.sr.gov.pl",
 "V": "ksiegi.wieczyste@wegrow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wegrow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-wejherowie",
@@ -4853,7 +4913,7 @@ window.SADY = [
 "III": "w3rodzinny@wejherowo.sr.gov.pl",
 "IV": "ksiegi_wejherowo@wejherowo.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wejherowo.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-wieliczce",
@@ -4866,7 +4926,7 @@ window.SADY = [
 "III": "sekretariat3kw@wieliczka.sr.gov.pl",
 "IV": "sekretariat4r@wieliczka.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wieliczka.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-wieluniu",
@@ -4923,7 +4983,9 @@ window.SADY = [
 "III": "iiirodzinny@wolow.sr.gov.pl",
 "IV": "ivksiegi.wieczyste@wolow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://wolow.sr.gov.pl",
+"zastepczy": "biuro.podawcze@wolow.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI. Podaje adres biura podawczego."
 },
 {
 "id": "sad-rejonowy-w-wolsztynie",
@@ -4963,13 +5025,13 @@ window.SADY = [
 "III": "3rodzinny@wyszkow.sr.gov.pl",
 "IV": "4wkw@wyszkow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wyszkow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zabkowicach-slaskich",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Ząbkowicach Śląskich",
-"boi": "",
+"boi": "boi@zabkowice.sr.gov.pl",
 "wydzialyEmail": {
 "I": "cywilny@zabkowice.sr.gov.pl",
 "II": "karny@zabkowice.sr.gov.pl",
@@ -4977,7 +5039,7 @@ window.SADY = [
 "IV": "pracy@zabkowice.sr.gov.pl",
 "V": "ksiegiwieczyste@zabkowice.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zabkowice.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zabrzu",
@@ -5007,7 +5069,7 @@ window.SADY = [
 "IV": "pracy@zagan.sr.gov.pl",
 "V": "kw@zagan.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zagan.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zakopanem",
@@ -5020,7 +5082,9 @@ window.SADY = [
 "III": "wydzialrodzinny@zakopane.sr.gov.pl",
 "V": "kw@zakopane.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://zakopane.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-zambrowie",
@@ -5050,7 +5114,7 @@ window.SADY = [
 "VI": "wkw@zamosc.sr.gov.pl",
 "VIII": "wykonawczy@zamosc.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zamosc.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zarach",
@@ -5064,7 +5128,7 @@ window.SADY = [
 "IV": "pracy@zary.sr.gov.pl",
 "V": "kw@zary.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zary.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zawierciu",
@@ -5078,7 +5142,7 @@ window.SADY = [
 "IV": "wydzial.pracy@zawiercie.sr.gov.pl",
 "VII": "wydzial.wykonania@zawiercie.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zawiercie.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zdunskiej-woli",
@@ -5092,7 +5156,7 @@ window.SADY = [
 "III": "rodzinny@zdwola.sr.gov.pl",
 "IV": "pracy@zdwola.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zdwola.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zgierzu",
@@ -5116,7 +5180,7 @@ window.SADY = [
 "II": "w.karny@zgorzelec.sr.gov.pl",
 "III": "w.rodzinny@zgorzelec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zgorzelec.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zielonej-gorze",
@@ -5134,7 +5198,9 @@ window.SADY = [
 "VIII": "wydzial8@zielona-gora.sr.gov.pl",
 "IX": "wydzial9@zielona-gora.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://zielona-gora.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-zlotoryi",
@@ -5147,7 +5213,8 @@ window.SADY = [
 "III": "wrodzinny@zlotoryja.sr.gov.pl",
 "V": "e.janiga@zlotoryja.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://zlotoryja.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 },
 {
 "id": "sad-rejonowy-w-zlotowie",
@@ -5160,7 +5227,9 @@ window.SADY = [
 "III": "rodzinny@zlotow.sr.gov.pl",
 "IV": "ksiegiwieczyste@zlotow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://zlotow.sr.gov.pl",
+"niepotwierdzony": true,
+"uwagi": "Na stronie sądu nie ma tego adresu BOI."
 },
 {
 "id": "sad-rejonowy-w-zninie",
@@ -5214,17 +5283,13 @@ window.SADY = [
 "II": "wydzial.karny@zyrardow.sr.gov.pl",
 "III": "wydzial.rodzinny@zyrardow.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zyrardow.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-zywcu",
 "typ": "SR",
 "nazwa": "Sąd Rejonowy w Żywcu",
 "boi": "boicywilny@zywiec.sr.gov.pl",
-"boiInne": [
-"boikarny@zywiec.sr.gov.pl",
-"boizamawianieakt@zywiec.sr.gov.pl"
-],
 "wydzialyEmail": {
 "I": "wydzial_cywilny@zywiec.sr.gov.pl",
 "II": "wydzial_karny@zywiec.sr.gov.pl",
@@ -5232,7 +5297,14 @@ window.SADY = [
 "IV": "wydzial_pracy@zywiec.sr.gov.pl",
 "V": "ksiegi.wieczyste@zywiec.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://zywiec.sr.gov.pl",
+"reguly": [
+{
+"wydzial": "karn",
+"sygn": "^(K|W)",
+"boi": "boikarny@zywiec.sr.gov.pl"
+}
+]
 },
 {
 "id": "sad-rejonowy-we-wloclawku",
@@ -5275,7 +5347,7 @@ window.SADY = [
 "III": "rodzinny@wloszczowa.sr.gov.pl",
 "IV": "ksiegi@wloszczowa.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wloszczowa.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-we-wrzesni",
@@ -5288,7 +5360,7 @@ window.SADY = [
 "III": "wydzial.rodzinny@wrzesnia.sr.gov.pl",
 "IV": "wydzial.kw@wrzesnia.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://wrzesnia.sr.gov.pl"
 },
 {
 "id": "sad-rejonowy-we-wschowie",
@@ -5301,6 +5373,7 @@ window.SADY = [
 "III": "rodzinny@wschowa.sr.gov.pl",
 "IV": "wkw@wschowa.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl (dane zbierane z oficjalnych stron), do sprawdzenia na stronie sądu"
+"zrodlo": "Strona sądu sprawdzona 14.12.2026: https://wschowa.sr.gov.pl",
+"uwagi": "Strona sądu nie podaje adresu e-mail BOI."
 }
 ];

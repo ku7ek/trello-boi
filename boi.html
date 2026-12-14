@@ -154,8 +154,10 @@
       : zast || wydW;
     if (sad && (sad.typ === 'WSA' || sad.typ === 'NSA')) $('rola').value = 'skarzacej';
     var spr = sad && /^(BOI sprawdzone|Strona sądu sprawdzona)/.test(sad.zrodlo || '');
-    var stan = !spr ? 'Adres z dlajurysty.pl, jeszcze niesprawdzony na stronie sądu.'
-      : sad.boi ? 'Adres BOI sprawdzony na stronie sądu.'
+    var stan = !sad ? ''
+      : sad.niepotwierdzony ? 'Adres z dlajurysty.pl. Strona sądu go nie podaje, więc przed wysłaniem warto go potwierdzić. ' + (sad.uwagi || '')
+      : !spr ? 'Adres z dlajurysty.pl, jeszcze niesprawdzony na stronie sądu.'
+      : sad.boi ? 'Adres BOI sprawdzony na stronie sądu.' + (sad.uwagi ? ' ' + sad.uwagi : '')
       : 'Strona sądu sprawdzona. ' + (sad.uwagi || 'Sąd nie podaje adresu e-mail BOI.');
     $('sad').innerHTML = sad
       ? '<span class="ok">✓</span> ' + esc(sad.nazwa) + (pola.wydzial ? ', ' + esc(pola.wydzial) : '') +

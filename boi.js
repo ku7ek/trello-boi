@@ -195,6 +195,7 @@
 
   var RODZAJE = {
     boi: 'BOI: prawomocność i doręczenie',
+    boinowa: 'BOI: nowa wiadomość',
     sygnatura: 'BOI: sygnatura akt po wysłaniu pisma',
     wydzial: 'Wydział: nowa wiadomość'
   };
@@ -282,7 +283,8 @@
     var sygn = (p.sygnatura || '[sygnatura]') + (p.poprzednia ? ' (poprzednio ' + p.poprzednia + ')' : '');
     var rola = ROLE[o.rola] || ROLE.powodowej;
     if (o.rodzaj === 'sygnatura') return wiadomoscSygnatura(p, o);
-    if (o.rodzaj === 'wydzial') {
+    // Wiadomość ogólna do wydziału albo do BOI: początek z sygnaturą, dalszą treść dopisuje pełnomocnik.
+    if (o.rodzaj === 'wydzial' || o.rodzaj === 'boinowa') {
       return {
         temat: sygn,
         tresc: 'Dzień dobry,\n\njako pełnomocnik ' + rola.kto + ' w sprawie o sygn. akt ' + sygn + ' '

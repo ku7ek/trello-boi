@@ -18,6 +18,7 @@
     ['pozwany', 'pozwany / dluznik'],
     ['sad', 'sad'],
     ['wydzial', 'wydzial'],
+    ['sygnaturanakazu', 'sygnatura nakazu'],
     ['sygnatura', 'sygnatura'],
     ['tryb', 'tryb'],
     ['wps', 'wps'],
@@ -47,6 +48,10 @@
         }
       }
     });
+    // Po sprzeciwie sprawa dostaje nową sygnaturę. Linia „Sygnatura:” to sygnatura aktualna,
+    // a „Sygnatura nakazu:” to sygnatura z postępowania nakazowego albo upominawczego.
+    if (!wynik.sygnatura && wynik.sygnaturanakazu) wynik.sygnatura = wynik.sygnaturanakazu;
+    if (wynik.sygnaturanakazu && norm(wynik.sygnaturanakazu) !== norm(wynik.sygnatura)) wynik.poprzednia = wynik.sygnaturanakazu;
     return wynik;
   }
 
@@ -175,6 +180,8 @@
     if (/^nakaz/.test(o)) return 'nakaz zapłaty';
     if (/^wyrok/.test(o)) return 'wyrok';
     if (/^postanowienie/.test(o)) return 'postanowienie';
+    if (p.poprzednia) return 'wyrok';
+    if (/\bnc\b/.test(norm(p.sygnatura))) return 'nakaz zapłaty';
     return '';
   }
 
@@ -192,7 +199,7 @@
 
   function zbudujWiadomosc(p, o) {
     o = o || {};
-    var sygn = p.sygnatura || '[sygnatura]';
+    var sygn = (p.sygnatura || '[sygnatura]') + (p.poprzednia ? ' (poprzednio ' + p.poprzednia + ')' : '');
     var rola = ROLE[o.rola] || ROLE.powodowej;
     if (o.rodzaj === 'wydzial') {
       return {

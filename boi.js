@@ -60,21 +60,31 @@
     return '';
   }
 
+  var STOP = { sad: 1, rejonowy: 1, okregowy: 1, apelacyjny: 1, wojewodzki: 1, administracyjny: 1, naczelny: 1,
+    dla: 1, w: 1, we: 1, z: 1, i: 1, siedziba: 1, miasta: 1, stolecznego: 1, sr: 1, so: 1, sa: 1, wsa: 1, nsa: 1,
+    wydzial: 1, cywilny: 1, karny: 1, gospodarczy: 1 };
+
+  function klucze(tekst) {
+    var k = {};
+    norm(tekst).split(/[^a-z]+/).forEach(function (w) {
+      if (w.length < 3 || STOP[w]) return;
+      k[w.slice(0, 4)] = 1;
+    });
+    return Object.keys(k);
+  }
+
   function znajdzSad(tekst, sady) {
     if (!tekst) return null;
-    var n = norm(tekst);
     var typ = typSadu(tekst);
-    var najlepszy = null, wynik = -1;
+    var kt = klucze(tekst);
+    var najlepszy = null, wynik = 0;
     (sady || []).forEach(function (s) {
       if (typ && s.typ !== typ) return;
-      if (s.typ === 'NSA') { if (typ === 'NSA' && 2 > wynik) { wynik = 2; najlepszy = s; } return; }
-      if (!s.miasto || n.indexOf(s.miasto) < 0) return;
-      var pkt = 1;
-      if (s.dzielnica) {
-        if (n.indexOf(s.dzielnica) < 0) return;
-        pkt += 2;
-      }
-      if (typ) pkt += 1;
+      if (s.typ === 'NSA') { if (typ === 'NSA' && wynik < 100) { wynik = 100; najlepszy = s; } return; }
+      var ks = s._k || (s._k = klucze(s.nazwa));
+      var traf = ks.filter(function (k) { return kt.indexOf(k) >= 0; }).length;
+      if (!traf) return;
+      var pkt = traf * 10 - (ks.length - traf);
       if (pkt > wynik) { wynik = pkt; najlepszy = s; }
     });
     return najlepszy;
@@ -87,28 +97,35 @@
 
   var EMAIL = /[\w.+-]+@[\w-]+(\.[\w-]+)+/;
 
-  function wybierzBoi(sad, wydzial, nadpisany) {
+  function symbolRepertorium(sygnatura) {
+    var t = String(sygnatura || '').trim();
+    var m = t.match(/^[IVXLC]+\s+([A-Za-zŁłŚśŻżŹźĆćŃńÓóĘęĄą-]+)/) || t.match(/^([A-Za-z-]+)\s+\d/);
+    return m ? m[1] : '';
+  }
+
+  function wybierzBoi(sad, wydzial, nadpisany, sygnatura) {
     var m = String(nadpisany || '').match(EMAIL);
     if (m) return { adres: m[0], zrodlo: 'linia BOI w opisie karty' };
     if (!sad) return { adres: '', zrodlo: '' };
-    var r = rzymska(wydzial);
+    var r = rzymska(wydzial) || rzymska(sygnatura);
     if (r && sad.wydzialy && sad.wydzialy[r]) {
       return { adres: sad.wydzialy[r], zrodlo: 'BOI dla ' + r + ' Wydziału' };
     }
-    var nw = norm(wydzial);
+    var nw = norm(wydzial), sym = symbolRepertorium(sygnatura);
     var reguly = sad.reguly || [];
     for (var i = 0; i < reguly.length; i++) {
-      if (nw && new RegExp(reguly[i].wydzial).test(nw)) {
-        return { adres: reguly[i].boi, zrodlo: 'BOI według wydziału' };
+      var g = reguly[i];
+      if ((nw && g.wydzial && new RegExp(g.wydzial).test(nw)) || (sym && g.sygn && new RegExp(g.sygn).test(sym))) {
+        return { adres: g.boi, zrodlo: 'BOI według wydziału' };
       }
     }
     if (sad.boi) return { adres: sad.boi, zrodlo: 'BOI sądu' };
     return { adres: '', zrodlo: '' };
   }
 
-  function wybierzWydzial(sad, wydzial) {
+  function wybierzWydzial(sad, wydzial, sygnatura) {
     if (!sad || !sad.wydzialyEmail) return { adres: '', zrodlo: '' };
-    var r = rzymska(wydzial);
+    var r = rzymska(wydzial) || rzymska(sygnatura);
     if (r && sad.wydzialyEmail[r]) return { adres: sad.wydzialyEmail[r], zrodlo: r + ' Wydział' };
     if (!r && sad.wydzialyEmail['_']) return { adres: sad.wydzialyEmail['_'], zrodlo: 'sekretariat sądu' };
     return { adres: '', zrodlo: '' };

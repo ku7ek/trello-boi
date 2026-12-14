@@ -142,11 +142,14 @@
     lista = (r[2] && r[2].name) || '';
     pola = BOI.parseOpis(karta.desc);
     sad = BOI.znajdzSad(pola.sad, window.SADY);
-    boi = BOI.wybierzBoi(sad, pola.wydzial, pola.boi);
-    wydz = BOI.wybierzWydzial(sad, pola.wydzial);
+    boi = BOI.wybierzBoi(sad, pola.wydzial, pola.boi, pola.sygnatura);
+    wydz = BOI.wybierzWydzial(sad, pola.wydzial, pola.sygnatura);
+    if (!wydz.adres && boi.adres) wydz = { adres: boi.adres, zrodlo: 'BOI, bo sąd nie podaje adresu tego wydziału', zastepczy: true };
     if (sad && (sad.typ === 'WSA' || sad.typ === 'NSA')) $('rola').value = 'skarzacej';
+    var spr = sad && /^BOI sprawdzone/.test(sad.zrodlo || '');
     $('sad').innerHTML = sad
-      ? '<span class="ok">✓</span> ' + sad.nazwa + (pola.wydzial ? ', ' + pola.wydzial : '')
+      ? '<span class="ok">✓</span> ' + sad.nazwa + (pola.wydzial ? ', ' + pola.wydzial : '') +
+        '<br><span class="info">' + (spr ? 'Adres BOI sprawdzony na stronie sądu.' : 'Adres z dlajurysty.pl, jeszcze niesprawdzony na stronie sądu.') + '</span>'
       : (pola.sad ? pola.sad : '');
     $('udw').value = adresKarty;
     if (!adresKarty) $('cardEmailBox').style.display = 'block';

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>E-mail do BOI – Power-Up</title>
+<script src="https://p.trellocdn.com/power-up.min.js"></script>
+</head>
+<body>
+<p>Power-Up Trello „E-mail do BOI” kancelarii r. pr. Łukasza Kuniewskiego.</p>
+<script>
+  var IKONA = 'https://ku7ek.github.io/trello-boi/icon.svg';
+  window.TrelloPowerUp.initialize({
+    'card-buttons': function (t) {
+      return [{
+        icon: IKONA,
+        text: 'E-mail do BOI',
+        callback: function (t) {
+          return t.popup({ title: 'E-mail do BOI', url: './boi.html', height: 620 });
+        }
+      }];
+    }
+  });
+</script>
+</body>
+</html>

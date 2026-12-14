@@ -2980,9 +2980,7 @@ window.SADY = [
 "V": "wgospodarczy@lomza.sr.gov.pl",
 "VI": "wksiag@lomza.sr.gov.pl"
 },
-"zrodlo": "dlajurysty.pl. Strona sądu sprawdzona 14.12.2026, ale nie podaje tego adresu: https://lomza.so.gov.pl",
-"niepotwierdzony": true,
-"uwagi": "Na stronie sądu nie ma tego adresu BOI."
+"zrodlo": "BOI sprawdzone na stronie sądu 14.12.2026: https://lomza.so.gov.pl"
 },
 {
 "id": "sad-rejonowy-w-lowiczu",

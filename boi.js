@@ -29,7 +29,8 @@
     ['komornik', 'komornik'],
     ['krz', 'krz'],
     ['boi', 'boi'],
-    ['folder', 'folder akt']
+    ['folder', 'folder akt'],
+    ['wniesienie', 'wniesienie']
   ];
 
   function parseOpis(desc) {
@@ -194,13 +195,93 @@
 
   var RODZAJE = {
     boi: 'BOI: prawomocność i doręczenie',
+    sygnatura: 'BOI: sygnatura akt po wysłaniu pisma',
     wydzial: 'Wydział: nowa wiadomość'
   };
+
+  // Zapytanie o sygnaturę: rodzaj pisma (z rodzajem gramatycznym) i sposób wniesienia.
+  var PISMA = {
+    pozew: { nazwa: 'pozew', r: 'm' },
+    wniosek: { nazwa: 'wniosek', r: 'm' },
+    skarga: { nazwa: 'skarga', r: 'f' },
+    pismo: { nazwa: 'pismo', r: 'n' }
+  };
+  function forma(rdzen, r) { return rdzen + ({ m: 'y', f: 'a', n: 'e' }[r] || 'y'); }
+  var SPOSOBY = {
+    poczta: { etykieta: 'poczta (operator wyznaczony)', tekst: function (r) { return forma('nadan', r) + ' w placówce pocztowej operatora wyznaczonego'; } },
+    portal: { etykieta: 'Portal Informacyjny', tekst: function (r) { return forma('złożon', r) + ' za pośrednictwem Portalu Informacyjnego Sądów Powszechnych'; } },
+    biuro: { etykieta: 'biuro podawcze sądu', tekst: function (r) { return forma('złożon', r) + ' w biurze podawczym Sądu'; } },
+    organ: { etykieta: 'za pośrednictwem organu', tekst: function (r) { return forma('wniesion', r) + ' za pośrednictwem organu'; } },
+    epuap: { etykieta: 'ePUAP', tekst: function (r) { return forma('wniesion', r) + ' przez ePUAP'; } }
+  };
+
+  function domyslnePismo(rola, typ) {
+    if (typ === 'WSA' || typ === 'NSA' || rola === 'skarzacej') return 'skarga';
+    if (rola === 'wierzyciela') return 'wniosek';
+    return 'pozew';
+  }
+
+  // Data „rrrr-mm-dd” albo „d.m.rrrr” → „dd.mm.rrrr r.”
+  function dataPl(d) {
+    var m = String(d || '').match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/) || null;
+    if (m) return ('0' + m[3]).slice(-2) + '.' + ('0' + m[2]).slice(-2) + '.' + m[1] + ' r.';
+    m = String(d || '').match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/);
+    if (m) return ('0' + m[1]).slice(-2) + '.' + ('0' + m[2]).slice(-2) + '.' + m[3] + ' r.';
+    return '';
+  }
+
+  // Linia „Wniesienie:” z karty, np. „10.12.2026, poczta, nr nadania 00759007731234567890”.
+  function rozbierzWniesienie(tekst) {
+    var t = String(tekst || ''), n = norm(t), w = {};
+    var d = t.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/);
+    if (d) w.data = d[3] + '-' + ('0' + d[2]).slice(-2) + '-' + ('0' + d[1]).slice(-2);
+    if (/portal/.test(n)) w.sposob = 'portal';
+    else if (/epuap/.test(n)) w.sposob = 'epuap';
+    else if (/organ/.test(n)) w.sposob = 'organ';
+    else if (/biur|podawcz|osobisc/.test(n)) w.sposob = 'biuro';
+    else if (/poczt|nadan|polecon/.test(n)) w.sposob = 'poczta';
+    var nr = t.replace(/(\d{1,2})\.(\d{1,2})\.(\d{4})/, '').match(/\b[A-Z]{0,2}\d{10,}[A-Z]{0,2}\b/);
+    if (nr) w.nr = nr[0];
+    return w;
+  }
+
+  function kropka(zdanie) { return /\.$/.test(zdanie) ? zdanie : zdanie + '.'; }
+
+  function wiadomoscSygnatura(p, o) {
+    var rola = ROLE[o.rola] || ROLE.powodowej;
+    var w = o.wniesienie || {};
+    var klucz = PISMA[w.pismo] ? w.pismo : domyslnePismo(o.rola, o.typ);
+    var pismo = PISMA[klucz], r = pismo.r;
+    var data = dataPl(w.data) || '[data]';
+    var sposob = (SPOSOBY[w.sposob] || SPOSOBY.poczta).tekst(r);
+    var nr = (w.sposob || 'poczta') === 'poczta' && w.nr ? ' (nr nadania: ' + w.nr + ')' : '';
+    // Nazwy stron zostają w mianowniku, bo program nie odmienia nazwisk ani nazw firm.
+    var strony = klucz === 'skarga'
+      ? 'stroną skarżącą jest ' + (p.powod || '[skarżący]') + ', a organem ' + (p.pozwany || '[organ]')
+      : klucz === 'wniosek'
+        ? 'wnioskodawcą jest ' + (p.powod || '[wnioskodawca]') + (p.pozwany ? ', a uczestnikiem ' + p.pozwany : '')
+        : 'stroną powodową jest ' + (p.powod || '[powód]') + ', a stroną pozwaną ' + (p.pozwany || '[pozwany]') +
+          (p.wps ? ' (wartość przedmiotu sporu: ' + p.wps + ')' : '');
+    var zostal = { m: 'został', f: 'została', n: 'zostało' }[r];
+    var wplynal = { m: 'wpłynął', f: 'wpłynęła', n: 'wpłynęło' }[r];
+    var Pismo = pismo.nazwa.charAt(0).toUpperCase() + pismo.nazwa.slice(1);
+    return {
+      temat: 'Zapytanie o sygnaturę akt | ' + (p.powod && p.pozwany ? p.powod + ' - ' + p.pozwany + ', ' : '') +
+        pismo.nazwa + ' z ' + data,
+      tresc: 'Dzień dobry,\n\n' +
+        kropka('jako pełnomocnik ' + rola.kto + ' uprzejmie proszę o podanie sygnatury akt oraz wydziału, który rozpoznaje sprawę, ' +
+        'w której ' + strony) + '\n\n' +
+        kropka(Pismo + ' ' + zostal + ' ' + sposob + ' w dniu ' + data + nr) + '\n\n' +
+        'Jeżeli sprawa nie ma jeszcze sygnatury, proszę o informację, czy ' + pismo.nazwa + ' ' + wplynal +
+        ' do Sądu, a jeśli tak, to kiedy.'
+    };
+  }
 
   function zbudujWiadomosc(p, o) {
     o = o || {};
     var sygn = (p.sygnatura || '[sygnatura]') + (p.poprzednia ? ' (poprzednio ' + p.poprzednia + ')' : '');
     var rola = ROLE[o.rola] || ROLE.powodowej;
+    if (o.rodzaj === 'sygnatura') return wiadomoscSygnatura(p, o);
     if (o.rodzaj === 'wydzial') {
       return {
         temat: sygn,
@@ -231,6 +312,7 @@
     norm: norm, parseOpis: parseOpis, typSadu: typSadu, znajdzSad: znajdzSad, sadZSygnatury: sadZSygnatury,
     wybierzBoi: wybierzBoi, wybierzWydzial: wybierzWydzial, rodzajOrzeczenia: rodzajOrzeczenia,
     zbudujWiadomosc: zbudujWiadomosc, mailto: mailto, ROLE: ROLE, RODZAJE: RODZAJE,
+    PISMA: PISMA, SPOSOBY: SPOSOBY, domyslnePismo: domyslnePismo, rozbierzWniesienie: rozbierzWniesienie, dataPl: dataPl,
     ADRES_TESTOWY: ADRES_TESTOWY, EMAIL: EMAIL
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

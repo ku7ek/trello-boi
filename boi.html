@@ -24,12 +24,42 @@
   button:hover { background: #dfe1e6; }
   .small { font-size: 12px; padding: 4px 8px; }
   #cardEmailBox { display: none; }
+  details { border: 1px solid #dfe1e6; border-radius: 3px; padding: 4px 8px 8px; margin: 6px 0; }
+  summary { cursor: pointer; font-weight: 600; font-size: 13px; color: #44546f; }
 </style>
 </head>
 <body>
 <div id="content">
   <div id="sad" class="info"></div>
   <div id="ostrzezenia"></div>
+
+  <details id="daneBox">
+    <summary>Dane sprawy</summary>
+    <label for="dSad">Sąd</label>
+    <input id="dSad" list="listaSadow" placeholder="zacznij pisać, np. Sąd Rejonowy dla Łodzi-Widzewa">
+    <datalist id="listaSadow"></datalist>
+    <div class="row">
+      <div>
+        <label for="dWydzial">Wydział</label>
+        <input id="dWydzial" placeholder="np. VIII Wydział Cywilny">
+      </div>
+      <div>
+        <label for="dSygn">Sygnatura</label>
+        <input id="dSygn" placeholder="np. VIII C 456/26">
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="dPowod">Powód / wierzyciel</label>
+        <input id="dPowod">
+      </div>
+      <div>
+        <label for="dPozwany">Pozwany / dłużnik</label>
+        <input id="dPozwany">
+      </div>
+    </div>
+    <div class="info">Dane z opisu karty mają pierwszeństwo. Dane wpisane tutaj okienko zapamiętuje dla tej karty.</div>
+  </details>
 
   <div class="row">
     <div>
@@ -45,6 +75,30 @@
         <option value="wierzyciela">wierzyciela</option>
       </select>
     </div>
+  </div>
+
+  <div id="wnBox" style="display:none">
+    <div class="row">
+      <div>
+        <label for="wnPismo">Pismo</label>
+        <select id="wnPismo"></select>
+      </div>
+      <div>
+        <label for="wnData">Data wniesienia</label>
+        <input id="wnData" type="date">
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="wnSposob">Sposób wniesienia</label>
+        <select id="wnSposob"></select>
+      </div>
+      <div id="wnNrBox">
+        <label for="wnNr">Nr nadania</label>
+        <input id="wnNr" placeholder="np. 00759007731234567890">
+      </div>
+    </div>
+    <div class="info">Dane można zapisać na karcie w linii „Wniesienie:”, np. „Wniesienie: 10.12.2026, poczta, nr nadania 0075…”.</div>
   </div>
 
   <label for="do">Do</label>
@@ -79,13 +133,31 @@
   var t = window.TrelloPowerUp.iframe();
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (x) { return String(x || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var pola = {}, sad = null, edytowana = false, lista = '', boi = {}, wydz = {};
+  // opis: dane z opisu karty. pola: dane użyte w wiadomości (opis, dane zapamiętane i wpisane w okienku).
+  var opis = {}, pola = {}, sad = null, edytowana = false, lista = '', boi = {}, wydz = {};
+  var pustyOpis = false, wnOpis = {}, reczne = {}, zapisTimer = null;
+  var DANE = { dSad: 'sad', dWydzial: 'wydzial', dSygn: 'sygnatura', dPowod: 'powod', dPozwany: 'pozwany' };
 
-  Object.keys(BOI.RODZAJE).forEach(function (k) {
+  function opcje(id, slownik, opisOpcji) {
+    Object.keys(slownik).forEach(function (k) {
+      var o = document.createElement('option');
+      o.value = k; o.textContent = opisOpcji(slownik[k]);
+      $(id).appendChild(o);
+    });
+  }
+  opcje('rodzaj', BOI.RODZAJE, function (v) { return v; });
+  opcje('wnPismo', BOI.PISMA, function (v) { return v.nazwa; });
+  opcje('wnSposob', BOI.SPOSOBY, function (v) { return v.etykieta; });
+  (window.SADY || []).forEach(function (s) {
     var o = document.createElement('option');
-    o.value = k; o.textContent = BOI.RODZAJE[k];
-    $('rodzaj').appendChild(o);
+    o.value = s.nazwa;
+    $('listaSadow').appendChild(o);
   });
+
+  function pokazWniesienie() {
+    $('wnBox').style.display = $('rodzaj').value === 'sygnatura' ? 'block' : 'none';
+    $('wnNrBox').style.visibility = $('wnSposob').value === 'poczta' ? 'visible' : 'hidden';
+  }
 
   function ostrzez(lista) {
     $('ostrzezenia').innerHTML = '';
@@ -101,24 +173,83 @@
   }
 
   function ustawAdres() {
-    var a = $('rodzaj').value === 'wydzial' ? wydz : boi;
+    var rodzaj = $('rodzaj').value;
+    var a = rodzaj === 'wydzial' ? wydz : boi;
     $('do').value = a.adres || '';
     $('doZrodlo').textContent = a.zrodlo ? 'Źródło adresu: ' + a.zrodlo + '.' : '';
     var uwagi = [];
-    if (!pola.sad && !sad) uwagi.push('Linia „Sąd:” w opisie karty jest pusta albo jej brak. Szablon danych dodaje przycisk „Dodaj szablon danych”.');
+    if (pustyOpis) uwagi.push('Opis tej karty jest pusty. Zadania utworzone przed zmianą przycisków nie mają kopii danych sprawy. Dane można wpisać poniżej w „Dane sprawy”.');
+    if (!pola.sad) uwagi.push('Brakuje sądu. Wybierz go w polu „Sąd” w danych sprawy.');
     else if (!sad) uwagi.push('Sąd „' + pola.sad + '” nie jest jeszcze na liście. Adres można wpisać w polu „Do”.');
-    if (sad && !a.adres) uwagi.push($('rodzaj').value === 'wydzial'
+    if (sad && !a.adres) uwagi.push(rodzaj === 'wydzial'
       ? 'Lista nie zawiera jeszcze adresu e-mail tego wydziału. Adres można wpisać w polu „Do”.'
       : 'Ten sąd nie podaje adresu e-mail BOI dla tego wydziału. ' + (sad.uwagi || ''));
-    if (!pola.sygnatura) uwagi.push('Linia „Sygnatura:” w opisie karty jest pusta.');
+    if (!pola.sygnatura && rodzaj !== 'sygnatura') uwagi.push('Brakuje sygnatury. Wpisz ją w danych sprawy albo wybierz wiadomość „BOI: sygnatura akt po wysłaniu pisma”.');
     ostrzez(uwagi);
   }
 
   function generuj() {
-    var m = BOI.zbudujWiadomosc(pola, { rola: $('rola').value, rodzaj: $('rodzaj').value, lista: lista, typ: sad && sad.typ });
+    var m = BOI.zbudujWiadomosc(pola, {
+      rola: $('rola').value, rodzaj: $('rodzaj').value, lista: lista, typ: sad && sad.typ,
+      wniesienie: { pismo: $('wnPismo').value, data: $('wnData').value, sposob: $('wnSposob').value, nr: $('wnNr').value.trim() }
+    });
     $('temat').value = m.temat;
     if (!edytowana) $('tresc').value = m.tresc;
     odswiezLink();
+  }
+
+  // Przelicza sąd, adresy i wiadomość po zmianie danych sprawy.
+  function przelicz() {
+    Object.keys(DANE).forEach(function (id) {
+      var v = $(id).value.trim();
+      if (v) pola[DANE[id]] = v; else delete pola[DANE[id]];
+    });
+    pola.poprzednia = pola.sygnaturanakazu && BOI.norm(pola.sygnaturanakazu) !== BOI.norm(pola.sygnatura || '') ? pola.sygnaturanakazu : undefined;
+    sad = BOI.znajdzSad(pola.sad, window.SADY) || BOI.sadZSygnatury(pola.sygnatura, window.SADY);
+    var admin = sad && (sad.typ === 'WSA' || sad.typ === 'NSA');
+    var boiW = BOI.wybierzBoi(sad, pola.wydzial, pola.boi, pola.sygnatura);
+    var wydW = BOI.wybierzWydzial(sad, pola.wydzial, pola.sygnatura);
+    var zast = sad && sad.zastepczy ? { adres: sad.zastepczy, zrodlo: 'adres zastępczy. ' + (sad.uwagi || '') } : null;
+    boi = boiW.adres ? boiW
+      : wydW.adres ? { adres: wydW.adres, zrodlo: 'sekretariat wydziału, bo sąd nie podaje adresu BOI' }
+      : zast || boiW;
+    wydz = wydW.adres ? wydW
+      : boiW.adres ? { adres: boiW.adres, zrodlo: 'BOI, bo sąd nie podaje adresu tego wydziału' }
+      : zast || wydW;
+    if (!reczne.rola && admin) $('rola').value = 'skarzacej';
+    // Bez sygnatury najpierw trzeba ją ustalić, więc okienko proponuje zapytanie o sygnaturę.
+    if (!reczne.rodzaj) $('rodzaj').value = pola.sygnatura ? 'boi' : 'sygnatura';
+    if (!reczne.wnPismo) $('wnPismo').value = BOI.domyslnePismo($('rola').value, sad && sad.typ);
+    if (!reczne.wnSposob && !wnOpis.sposob) $('wnSposob').value = admin ? 'organ' : 'poczta';
+    var spr = sad && /^(BOI sprawdzone|Strona sądu sprawdzona)/.test(sad.zrodlo || '');
+    var stan = !sad ? ''
+      : sad.niepotwierdzony ? 'Adres z dlajurysty.pl. Strona sądu go nie podaje, więc przed wysłaniem warto go potwierdzić. ' + (sad.uwagi || '')
+      : !spr ? 'Adres z dlajurysty.pl, jeszcze niesprawdzony na stronie sądu.'
+      : sad.boi ? 'Adres BOI sprawdzony na stronie sądu.' + (sad.uwagi ? ' ' + sad.uwagi : '')
+      : 'Strona sądu sprawdzona. ' + (sad.uwagi || 'Sąd nie podaje adresu e-mail BOI.');
+    $('sad').innerHTML = sad
+      ? '<span class="ok">✓</span> ' + esc(sad.nazwa) + (pola.wydzial ? ', ' + esc(pola.wydzial) : '') +
+        '<br><span class="info">' + esc(stan) + '</span>'
+      : esc(pola.sad);
+    pokazWniesienie();
+    ustawAdres();
+    generuj();
+    t.sizeTo('#content');
+  }
+
+  // Zapamiętuje w karcie tylko dane, których nie ma w opisie karty.
+  function zapamietaj() {
+    clearTimeout(zapisTimer);
+    zapisTimer = setTimeout(function () {
+      var dane = {};
+      Object.keys(DANE).forEach(function (id) {
+        var k = DANE[id], v = $(id).value.trim();
+        if (v && v !== (opis[k] || '')) dane[k] = v;
+      });
+      t.set('card', 'shared', 'dane', dane).then(function () {
+        $('status').textContent = Object.keys(dane).length ? 'Dane sprawy zapamiętane dla tej karty.' : '';
+      });
+    }, 800);
   }
 
   function kopiuj(tekst, co) {
@@ -137,43 +268,47 @@
   Promise.all([
     t.card('id', 'name', 'desc'),
     t.get('card', 'shared', 'cardEmail'),
-    t.list('name').catch(function () { return { name: '' }; })
+    t.list('name').catch(function () { return { name: '' }; }),
+    t.get('card', 'shared', 'dane')
   ]).then(function (r) {
-    var karta = r[0], adresKarty = r[1] || '';
+    var karta = r[0], adresKarty = r[1] || '', zapamietane = r[3] || {};
     lista = (r[2] && r[2].name) || '';
-    pola = BOI.parseOpis(karta.desc);
-    sad = BOI.znajdzSad(pola.sad, window.SADY) || BOI.sadZSygnatury(pola.sygnatura, window.SADY);
-    var boiW = BOI.wybierzBoi(sad, pola.wydzial, pola.boi, pola.sygnatura);
-    var wydW = BOI.wybierzWydzial(sad, pola.wydzial, pola.sygnatura);
-    var zast = sad && sad.zastepczy ? { adres: sad.zastepczy, zrodlo: 'adres zastępczy. ' + (sad.uwagi || '') } : null;
-    boi = boiW.adres ? boiW
-      : wydW.adres ? { adres: wydW.adres, zrodlo: 'sekretariat wydziału, bo sąd nie podaje adresu BOI' }
-      : zast || boiW;
-    wydz = wydW.adres ? wydW
-      : boiW.adres ? { adres: boiW.adres, zrodlo: 'BOI, bo sąd nie podaje adresu tego wydziału' }
-      : zast || wydW;
-    if (sad && (sad.typ === 'WSA' || sad.typ === 'NSA')) $('rola').value = 'skarzacej';
-    var spr = sad && /^(BOI sprawdzone|Strona sądu sprawdzona)/.test(sad.zrodlo || '');
-    var stan = !sad ? ''
-      : sad.niepotwierdzony ? 'Adres z dlajurysty.pl. Strona sądu go nie podaje, więc przed wysłaniem warto go potwierdzić. ' + (sad.uwagi || '')
-      : !spr ? 'Adres z dlajurysty.pl, jeszcze niesprawdzony na stronie sądu.'
-      : sad.boi ? 'Adres BOI sprawdzony na stronie sądu.' + (sad.uwagi ? ' ' + sad.uwagi : '')
-      : 'Strona sądu sprawdzona. ' + (sad.uwagi || 'Sąd nie podaje adresu e-mail BOI.');
-    $('sad').innerHTML = sad
-      ? '<span class="ok">✓</span> ' + esc(sad.nazwa) + (pola.wydzial ? ', ' + esc(pola.wydzial) : '') +
-        '<br><span class="info">' + esc(stan) + '</span>'
-      : esc(pola.sad);
+    pustyOpis = !String(karta.desc || '').trim() && !Object.keys(zapamietane).length;
+    opis = BOI.parseOpis(karta.desc);
+    pola = {};
+    Object.keys(opis).forEach(function (k) { pola[k] = opis[k]; });
+    Object.keys(zapamietane).forEach(function (k) { if (!opis[k]) pola[k] = zapamietane[k]; });
+    var znaleziony = BOI.znajdzSad(pola.sad, window.SADY);
+    $('dSad').value = znaleziony ? znaleziony.nazwa : (pola.sad || '');
+    $('dWydzial').value = pola.wydzial || '';
+    $('dSygn').value = pola.sygnatura || '';
+    $('dPowod').value = pola.powod || '';
+    $('dPozwany').value = pola.pozwany || '';
+    if (!pola.sad || !pola.sygnatura || !pola.powod || !pola.pozwany) $('daneBox').open = true;
+    wnOpis = BOI.rozbierzWniesienie(pola.wniesienie);
+    $('wnData').value = wnOpis.data || '';
+    if (wnOpis.sposob) $('wnSposob').value = wnOpis.sposob;
+    $('wnNr').value = wnOpis.nr || '';
     $('udw').value = adresKarty;
     if (!adresKarty) $('cardEmailBox').style.display = 'block';
-    ustawAdres();
-    generuj();
+    przelicz();
     return t.sizeTo('#content');
   }).catch(function (e) {
     ostrzez(['Błąd odczytu karty: ' + (e && e.message ? e.message : e)]);
   });
 
-  $('rodzaj').addEventListener('change', function () { edytowana = false; ustawAdres(); generuj(); t.sizeTo('#content'); });
-  $('rola').addEventListener('change', function () { edytowana = false; generuj(); });
+  Object.keys(DANE).forEach(function (id) {
+    $(id).addEventListener('input', function () { edytowana = false; przelicz(); zapamietaj(); });
+  });
+  $('daneBox').addEventListener('toggle', function () { t.sizeTo('#content'); });
+  $('rodzaj').addEventListener('change', function () { reczne.rodzaj = true; edytowana = false; przelicz(); });
+  $('rola').addEventListener('change', function () { reczne.rola = true; edytowana = false; przelicz(); });
+  ['wnPismo', 'wnSposob'].forEach(function (id) {
+    $(id).addEventListener('change', function () { reczne[id] = true; edytowana = false; przelicz(); });
+  });
+  ['wnData', 'wnNr'].forEach(function (id) {
+    $(id).addEventListener(id === 'wnNr' ? 'input' : 'change', function () { edytowana = false; generuj(); });
+  });
   $('tresc').addEventListener('input', function () { edytowana = true; odswiezLink(); });
   ['do', 'udw', 'temat'].forEach(function (id) { $(id).addEventListener('input', odswiezLink); });
 
